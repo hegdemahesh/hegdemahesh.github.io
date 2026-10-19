@@ -52,7 +52,7 @@ You have two simple ways to edit any text in the presentation or dossier:
    - Executive summary emphasizing 18+ years of experience, Technoyana Digital Transformation Services, cloud architecture, and end-to-end digital product leadership.
 
 2. **Slide 2: Technoyana & SrushtiLabs: Generative 3D Platforms & Spatial Computing**
-   - *Voxelforge AI* ([srushtilabs.com/voxelforge/](https://srushtilabs.com/voxelforge/)): Generative AI platform creating modular 3D assets for Unreal Engine, Unity, and real-time WebGL.
+   - *Aksham3d* ([srushtilabs.com/aksham3d/](https://srushtilabs.com/aksham3d/)): Generative AI platform creating modular 3D assets for Unreal Engine, Unity, and real-time WebGL.
    - *Ayam3d* ([ayam3d.in](https://ayam3d.in/)): Parametric-based AI 3D model generation from natural language prompts in seconds. Received investor interest; actively seeking partners.
 
 3. **Slide 3: Cyient / PHILIPS: Intellispace Critical Care & Anesthesia (ICCA)**
@@ -86,7 +86,7 @@ You have two simple ways to edit any text in the presentation or dossier:
    - Clean synthesis across Scalable Frontend & Modular Architecture, Spatial 3D / CAD & Generative AI, High Reliability & Operational Security, and Agile Leadership & Startup Delivery.
 
 10. **Slide 10: Major Achievements & Milestones**
-    - Cisco Stadium Vision 4-year zero-downtime migration, Philips ICCA healthcare software, Voxelforge AI & Ayam3d generative 3D platforms, and Moonraft Enterprise UI Design System.
+    - Cisco Stadium Vision 4-year zero-downtime migration, Philips ICCA healthcare software, Aksham3d & Ayam3d generative 3D platforms, and Moonraft Enterprise UI Design System.
 
 11. **Slide 11: Challenges Faced & Resolutions Implemented**
     - Technical resolutions for legacy platform migrations, 24/7 ICU continuous uptime, cross-squad UI fragmentation, and generative 3D mesh polygon reduction.

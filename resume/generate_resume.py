@@ -316,7 +316,7 @@ def generate_html_and_pdf():
     <strong>Versatile Technology Leader, Enterprise Architect, and Product Strategist</strong> with <strong>18+ years</strong> of track record architecting high-performance digital products, distributed cloud platforms, and immersive spatial 3D systems. Expert in <strong>React, Angular, TypeScript, Node.js, Web Components (LitElement), Cloud architectures (GCP/Firebase, AWS)</strong>, and resilient offline-first PWAs. Dual-disciplined background blending Human Interface Design (<strong>M.S. in Computing, UK</strong>) with Electronics & Communication Engineering (<strong>B.E.</strong>), uniquely bridging high-level executive business strategy with deep, hands-on architectural rigor.
   </div>
   <div class="summary-text">
-    Currently serving as <strong>Chief Technology Officer (CTO) at eBodhya Technologies</strong>, spearheading the platform architecture, AI evaluation engines, and engineering execution for an Academic Intelligence Operating System, alongside leading <strong>Technoyana Digital Transformation Services</strong> as Founder & CTO (incubating deep-tech product studios including <strong>SrushtiLabs</strong>' generative 3D platforms, VoxelForge AI, Ayam3d, and <strong>Twitan</strong>'s high-reliability sports SaaS suite, Shutlify & Twicket). Proven background executing mission-critical enterprise modernizations (4-year zero-downtime migration of Cisco Stadium Vision Director), clinical ICU software (Philips Healthcare ICCA), and cross-framework UI design systems.
+    Currently serving as <strong>Chief Technology Officer (CTO) at eBodhya Technologies</strong>, spearheading the platform architecture, AI evaluation engines, and engineering execution for an Academic Intelligence Operating System, alongside leading <strong>Technoyana Digital Transformation Services</strong> as Founder & CTO (incubating deep-tech product studios including <strong>SrushtiLabs</strong>' generative 3D platforms, Aksham3d, Ayam3d, and <strong>Twitan</strong>'s high-reliability sports SaaS suite, Shutlify & Twicket). Proven background executing mission-critical enterprise modernizations (4-year zero-downtime migration of Cisco Stadium Vision Director), clinical ICU software (Philips Healthcare ICCA), and cross-framework UI design systems.
   </div>
 </section>
 
@@ -385,9 +385,9 @@ def generate_html_and_pdf():
     <ul class="exp-bullets">
       <li>Direct end-to-end technology vision, cloud architecture, and product engineering across Technoyana's incubator portfolio and enterprise consulting initiatives.</li>
       <li>
-        <strong>SrushtiLabs (Spatial AI & 3D Tech Division) | <a href="https://srushtilabs.com/voxelforge/" target="_blank">srushtilabs.com</a></strong>:
+        <strong>SrushtiLabs (Spatial AI & 3D Tech Division) | <a href="https://srushtilabs.com/aksham3d/" target="_blank">srushtilabs.com</a></strong>:
         <ul style="margin: 2px 0 2px 14px;">
-          <li>Architected <strong>VoxelForge AI</strong> (<a href="https://srushtilabs.com/voxelforge/" target="_blank">srushtilabs.com/voxelforge/</a>), a generative 3D asset platform producing modular, low-poly 3D models and asset bundles optimized for real-time engines including Unreal Engine, Unity, and WebGL.</li>
+          <li>Architected <strong>Aksham3d</strong> (<a href="https://srushtilabs.com/aksham3d/" target="_blank">srushtilabs.com/aksham3d/</a>), a generative 3D asset platform producing modular, low-poly 3D models and asset bundles optimized for real-time engines including Unreal Engine, Unity, and WebGL.</li>
           <li>Engineered <strong>Ayam3d</strong> (<a href="https://ayam3d.in/" target="_blank">ayam3d.in/</a>), a parametric AI 3D mesh synthesis engine transforming natural language prompts into production 3D assets with automated retopology and tileable PBR texture pipelines; secured early investor validation.</li>
         </ul>
       </li>
@@ -754,7 +754,7 @@ def generate_docx():
     p_sum2.paragraph_format.space_before = Pt(2)
     p_sum2.paragraph_format.space_after = Pt(8)
     p_sum2.paragraph_format.line_spacing = 1.2
-    r_s2 = p_sum2.add_run("Currently serving as Chief Technology Officer (CTO) at eBodhya Technologies, spearheading the platform architecture, AI evaluation engines, and engineering execution for an Academic Intelligence Operating System, alongside leading Technoyana Digital Transformation Services as Founder & CTO (incubating deep-tech product studios including SrushtiLabs' generative 3D platforms, VoxelForge AI, Ayam3d, and Twitan's high-reliability sports SaaS suite, Shutlify & Twicket). Proven background executing mission-critical enterprise modernizations (4-year zero-downtime migration of Cisco Stadium Vision Director), clinical ICU software (Philips Healthcare ICCA), and cross-framework UI design systems.")
+    r_s2 = p_sum2.add_run("Currently serving as Chief Technology Officer (CTO) at eBodhya Technologies, spearheading the platform architecture, AI evaluation engines, and engineering execution for an Academic Intelligence Operating System, alongside leading Technoyana Digital Transformation Services as Founder & CTO (incubating deep-tech product studios including SrushtiLabs' generative 3D platforms, Aksham3d, Ayam3d, and Twitan's high-reliability sports SaaS suite, Shutlify & Twicket). Proven background executing mission-critical enterprise modernizations (4-year zero-downtime migration of Cisco Stadium Vision Director), clinical ICU software (Philips Healthcare ICCA), and cross-framework UI design systems.")
     r_s2.font.name = "Segoe UI"
     r_s2.font.size = Pt(9.5)
     r_s2.font.color.rgb = RGBColor(51, 65, 85)
@@ -830,7 +830,7 @@ def generate_docx():
     # Technoyana
     add_job_header("Founder & Chief Technology Officer (CTO)", "Technoyana Digital Transformation Services Pvt. Ltd.", "May 2021 – Present", "Bengaluru, India · Enterprise Product Engineering, Spatial AI & High-Reliability SaaS Studio")
     add_bullet_item(doc, "", "Direct end-to-end technology vision, cloud architecture, and product engineering across Technoyana's incubator portfolio and enterprise consulting initiatives.")
-    add_bullet_item(doc, "SrushtiLabs (Spatial AI & 3D Tech Division): ", "Architected VoxelForge AI (srushtilabs.com/voxelforge/), a generative 3D asset platform producing modular, low-poly 3D models and asset bundles optimized for real-time engines including Unreal Engine, Unity, and WebGL.", [
+    add_bullet_item(doc, "SrushtiLabs (Spatial AI & 3D Tech Division): ", "Architected Aksham3d (srushtilabs.com/aksham3d/), a generative 3D asset platform producing modular, low-poly 3D models and asset bundles optimized for real-time engines including Unreal Engine, Unity, and WebGL.", [
         ("Ayam3d (ayam3d.in): ", "Engineered parametric AI 3D mesh synthesis engine transforming natural language prompts into production 3D assets with automated retopology and tileable PBR texture pipelines; secured early investor validation.")
     ])
     add_bullet_item(doc, "Twitan (Sports SaaS Studio): ", "Architected Shutlify (Badminton OS - twitan.com), an end-to-end tournament management platform featuring automated knockout/round-robin fixture engines, live court arbitration, multi-court scheduling, and offline-first PWA resilience for venue Wi-Fi drops (deployed at tournaments like HBL Sirsi).", [

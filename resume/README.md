@@ -28,7 +28,7 @@
 - **Core Competencies & Technical Mastery**: 6 structured cards (*Executive & Technical Leadership*, *Frontend & Web Systems*, *AI, Spatial Computing & 3D Tech*, *Cloud, Backend & Offline Architecture*, *Enterprise Security & Reliability*, *Design Systems & UX Strategy*).
 - **eBodhya Technologies Private Limited** (Fractional CTO | Sep 2026 – Present): Academic Intelligence OS, curriculum-aware AI workflows, automated assessment generation, and student analytics.
 - **Technoyana Digital Transformation Services Pvt. Ltd.** (Founder & CTO | May 2021 – Present):
-  - **SrushtiLabs (Spatial AI & 3D Tech)**: *VoxelForge AI* (generative modular 3D for real-time engines) & *Ayam3d* (parametric prompt-to-3D mesh & PBR texture pipeline).
+  - **SrushtiLabs (Spatial AI & 3D Tech)**: *Aksham3d* (generative modular 3D for real-time engines) & *Ayam3d* (parametric prompt-to-3D mesh & PBR texture pipeline).
   - **Twitan (Sports SaaS Studio)**: *Shutlify* (Badminton OS — automated brackets, real-time court scoring, offline-first PWA) & *Twicket* (live cricket scoring engine).
   - **Specialized Multi-Disciplinary Engineering**: Customized CNC machine controller interfaces, CAD/CAM automation, 3D simulations, and an escrow-backed financial parking payment application with secure transaction settlement.
 

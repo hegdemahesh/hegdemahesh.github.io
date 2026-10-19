@@ -160,7 +160,7 @@ def create_deck(output_pptx_path):
     add_footer(s1, 1, TOTAL_SLIDES, dark=True)
 
     # =========================================================================
-    # SLIDE 2: TECHNOYANA & SRUSHTILABS (VOXELFORGE & AYAM3D)
+    # SLIDE 2: TECHNOYANA & SRUSHTILABS (AKSHAM3D & AYAM3D)
     # =========================================================================
     s2 = prs.slides.add_slide(blank_layout)
     set_slide_background(s2, COLOR_BG_LIGHT)
@@ -170,21 +170,21 @@ def create_deck(output_pptx_path):
     top_pos = Inches(1.52)
     h_pos = Inches(5.35)
 
-    # Left: Voxelforge AI (No Card Frame - Simple, Large, Elegant Text)
+    # Left: Aksham3d (No Card Frame - Simple, Large, Elegant Text)
     tb1 = s2.shapes.add_textbox(Inches(0.8), top_pos, col_w, h_pos)
     tf1 = tb1.text_frame
     tf1.word_wrap = True
     tf1.margin_left = tf1.margin_right = tf1.margin_top = tf1.margin_bottom = 0
 
     p = tf1.paragraphs[0]
-    p.text = "Voxelforge AI"
+    p.text = "Aksham3d"
     p.font.size = Pt(23)
     p.font.bold = True
     p.font.color.rgb = COLOR_PRIMARY_DARK
     p.space_after = Pt(2)
 
     p_sub = tf1.add_paragraph()
-    p_sub.text = "Modular 3D Generative AI Platform | srushtilabs.com/voxelforge/"
+    p_sub.text = "Modular 3D Generative AI Platform | srushtilabs.com/aksham3d/"
     p_sub.font.size = Pt(13)
     p_sub.font.bold = True
     p_sub.font.color.rgb = COLOR_BRAND_DEEP
@@ -192,10 +192,10 @@ def create_deck(output_pptx_path):
 
     v_points = [
         ("Role & Entity", "Founder & CTO at SrushtiLabs (Technoyana Digital Transformation Services Pvt. Ltd.)."),
-        ("Core Product", "Developed Voxelforge AI, a generative AI product creating modular 3D assets based on user prompt inputs."),
+        ("Core Product", "Developed Aksham3d, a generative AI product creating modular 3D assets based on user prompt inputs."),
         ("Gaming & Visualization", "Produces game-ready, low-poly modular 3D models and bundles optimized for immediate integration into Unreal Engine, Unity, and real-time WebGL engines."),
         ("Prototyping Speed", "Automates prompt-to-3D geometry conversion, texture baking, and polygon reduction, cutting 3D asset turnaround from days to minutes."),
-        ("Live Application", "Fully deployed and operational at srushtilabs.com/voxelforge/.")
+        ("Live Application", "Fully deployed and operational at srushtilabs.com/aksham3d/.")
     ]
     for lbl, val in v_points:
         vp = tf1.add_paragraph()
@@ -232,7 +232,7 @@ def create_deck(output_pptx_path):
     p_sub2.space_after = Pt(14)
 
     a_points = [
-        ("Concept & Vision", "Extended the Voxelforge concept into Ayam3d ('Ayam' meaning Dimension), focusing on parametric-based 3D model generation from natural language prompts."),
+        ("Concept & Vision", "Extended the Aksham3d concept into Ayam3d ('Ayam' meaning Dimension), focusing on parametric-based 3D model generation from natural language prompts."),
         ("Instant Generation", "Emphasizes generating structured 3D models in seconds utilizing custom trained AI models and geometric constraint solvers."),
         ("Investor Interest", "Successfully generated early investor interest, validating the market demand for real-time generative 3D synthesis."),
         ("Active Development", "Currently under active development; actively seeking partners and promoters to help scale the AI pipeline."),
@@ -757,7 +757,7 @@ def create_deck(output_pptx_path):
         ("Photoshop Texture Pipelines", "Generated realistic multi-layer textures using Adobe Photoshop, including satellite imagery alignment, seasonal variants, and night-vision/illumination maps."),
         ("Locked 60 FPS Real-Time Budgets", "Engineered all 3D assets under strict polygon limits and Level of Detail (LOD) hierarchies to guarantee zero-latency 60 FPS simulator performance."),
         ("Pure Visual & Design Craft", "Specialized design role bridging artistic 3D visualization, photorealistic texturing, and rigorous database integration."),
-        ("Foundational 3D Discipline", "This early career experience in simulation systems established the deep graphics and spatial computing expertise that later led to Voxelforge AI and Ayam3d.")
+        ("Foundational 3D Discipline", "This early career experience in simulation systems established the deep graphics and spatial computing expertise that later led to Aksham3d and Ayam3d.")
     ]
     for lbl, val in cae2_points:
         cp = tf_cae2.add_paragraph()
@@ -799,7 +799,7 @@ def create_deck(output_pptx_path):
         ("2. Spatial 3D, CAD & Generative AI",
          COLOR_BRAND_DEEP,
          [
-             "Voxelforge AI (generative modular 3D for Unreal/Unity/WebGL) & Ayam3d (parametric 3D).",
+             "Aksham3d (generative modular 3D for Unreal/Unity/WebGL) & Ayam3d (parametric 3D).",
              "Architectural 3D visualization, animated walkthroughs, and CAD/CAM CNC machine development.",
              "Flight simulator 3D terrain and aircraft databases under locked 60 FPS budgets (CAE).",
              "Interactive 3D parts inspection explorer supporting millions of catalog components."
@@ -928,7 +928,7 @@ def create_deck(output_pptx_path):
     p.space_after = Pt(4)
 
     ach_3 = [
-        ("Product Innovation", "Founded and launched Voxelforge AI (srushtilabs.com/voxelforge/), generating modular 3D assets from natural language."),
+        ("Product Innovation", "Founded and launched Aksham3d (srushtilabs.com/aksham3d/), generating modular 3D assets from natural language."),
         ("Game-Ready Bundles", "Automated geometry synthesis, texture baking, and polygon reduction for instant Unreal Engine, Unity, and WebGL integration."),
         ("Parametric AI (Ayam3d)", "Developed Ayam3d (ayam3d.in) for parametric 3D generation in seconds, earning early investor interest and partner validation.")
     ]

@@ -18,7 +18,7 @@ Technoyana acts as both an enterprise product engineering incubator and the core
    - **Twicket**: High-fidelity live scoring and statistical engine for cricket tournaments.
 
 2. **Srushtilabs ([srushtilabs.com](https://srushtilabs.com)) — Spatial AI & 3D Tech**
-   - **Voxelforge AI**: AI-assisted generative 3D asset workflows producing game-ready, low-poly modular assets for Unreal Engine, Unity, and WebGL.
+   - **Aksham3d**: AI-assisted generative 3D asset workflows producing game-ready, low-poly modular assets for Unreal Engine, Unity, and WebGL.
    - **ayam3d**: Exploratory R&D in generative 3D mesh synthesis, automated retopology, and PBR textures.
 
 ---

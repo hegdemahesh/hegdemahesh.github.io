@@ -62,7 +62,7 @@ Across my product and enterprise platforms (including **Shutlify Sports OS**, **
 
 #### 4. End-to-End Architecture Ownership (2–3 Real-World Examples)
 
-* **Example A: VoxelForge AI & Ayam3d (Generative 3D & Spatial AI Platforms — Technoyana / SrushtiLabs)**:
+* **Example A: Aksham3d & Ayam3d (Generative 3D & Spatial AI Platforms — Technoyana / SrushtiLabs)**:
   * **Architecture Overview**: Architected end-to-end generative 3D platforms converting text prompts into optimized, game-ready 3D assets and parametric meshes.
   * **Key Decisions**: Designed a modern web client (React/Next.js, TypeScript) coupled with asynchronous Node.js microservices and WebGL/Three.js interactive inspection viewers; engineered automated mesh optimization (retopology and polygon decimation) to deliver real-time browser performance.
 
@@ -101,7 +101,7 @@ Across my product and enterprise platforms (including **Shutlify Sports OS**, **
 * **Daily Engineering Workflow**:
   * Active daily user of **Claude 3.5 Sonnet / 3.7 Sonnet**, **Claude Code CLI**, and AI coding assistants for terminal-driven workflows, multi-file refactoring, writing comprehensive unit/integration test suites (Jest/Vitest), and drafting technical design documentation.
 * **Hands-on AI Products Architected**:
-  * **Technoyana / SrushtiLabs (VoxelForge AI & Ayam3d)**: Built generative AI platforms that turn natural language prompts into modular 3D assets, automated retopology, and tileable PBR texture workflows ([srushtilabs.com/voxelforge](https://srushtilabs.com/voxelforge)).
+  * **Technoyana / SrushtiLabs (Aksham3d & Ayam3d)**: Built generative AI platforms that turn natural language prompts into modular 3D assets, automated retopology, and tileable PBR texture workflows ([srushtilabs.com/aksham3d](https://srushtilabs.com/aksham3d)).
   * **eBodhya Technologies**: Architected an Academic Intelligence OS incorporating LLM-assisted workflows for curriculum-aligned question generation, rubric-based evaluation, and student learning analytics.
 * **AI Engineering Best Practices**:
   * Strong practical experience with structured JSON outputs (`response_format` / tool calling), prompt chaining, context window management, and hallucination guardrails.
@@ -129,7 +129,7 @@ Across my product and enterprise platforms (including **Shutlify Sports OS**, **
 ---
 
 #### 10. Product / SaaS Platform Engineering Experience (Years)
-* **8–10+ Years** dedicated to multi-tenant Product and SaaS platform engineering across **Technoyana / Twitan** (Shutlify Sports OS), **SrushtiLabs** (VoxelForge AI), **eBodhya Technologies**, alongside enterprise SaaS product platforms at **Cisco Systems** and **Philips Healthcare** (18+ Years total engineering experience).
+* **8–10+ Years** dedicated to multi-tenant Product and SaaS platform engineering across **Technoyana / Twitan** (Shutlify Sports OS), **SrushtiLabs** (Aksham3d), **eBodhya Technologies**, alongside enterprise SaaS product platforms at **Cisco Systems** and **Philips Healthcare** (18+ Years total engineering experience).
 
 ---
 

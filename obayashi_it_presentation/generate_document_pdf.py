@@ -192,12 +192,12 @@ html_content = f"""<!DOCTYPE html>
 <h3>1. Projects Executed as Founder at Technoyana Digital Transformation Services Pvt. Ltd.</h3>
 <div class="grid-2">
   <div class="card">
-    <h4>Voxelforge AI (srushtilabs.com/voxelforge/)</h4>
-    <p>Developed Voxelforge AI, a generative AI platform creating modular 3D assets from user prompt inputs. Generates game-ready, low-poly modular 3D models and asset bundles optimized for immediate assembly in Unreal Engine, Unity, and real-time WebGL engines, cutting prototyping turnaround from days to minutes.</p>
+    <h4>Aksham3d (srushtilabs.com/aksham3d/)</h4>
+    <p>Developed Aksham3d, a generative AI platform creating modular 3D assets from user prompt inputs. Generates game-ready, low-poly modular 3D models and asset bundles optimized for immediate assembly in Unreal Engine, Unity, and real-time WebGL engines, cutting prototyping turnaround from days to minutes.</p>
   </div>
   <div class="card">
     <h4>Ayam3d (ayam3d.in)</h4>
-    <p>Extended the Voxelforge concept into Ayam3d ('Ayam' meaning Dimension), generating parametric-based 3D models from natural language prompts in seconds using custom trained AI models. Received early investor interest; actively developing and seeking strategic partners to scale the AI pipeline.</p>
+    <p>Extended the Aksham3d concept into Ayam3d ('Ayam' meaning Dimension), generating parametric-based 3D models from natural language prompts in seconds using custom trained AI models. Received early investor interest; actively developing and seeking strategic partners to scale the AI pipeline.</p>
   </div>
 </div>
 
@@ -274,7 +274,7 @@ html_content = f"""<!DOCTYPE html>
   </div>
   <div class="card">
     <h4>3. Generative 3D Asset & Spatial AI (SrushtiLabs)</h4>
-    <p>Founded and launched Voxelforge AI (srushtilabs.com/voxelforge/) creating modular, game-ready 3D bundles for Unreal Engine, Unity, and WebGL. Developed Ayam3d (ayam3d.in) for parametric 3D model generation, earning early investor interest.</p>
+    <p>Founded and launched Aksham3d (srushtilabs.com/aksham3d/) creating modular, game-ready 3D bundles for Unreal Engine, Unity, and WebGL. Developed Ayam3d (ayam3d.in) for parametric 3D model generation, earning early investor interest.</p>
   </div>
   <div class="card">
     <h4>4. Enterprise UI Design System & Cisco BMS Telemetry</h4>

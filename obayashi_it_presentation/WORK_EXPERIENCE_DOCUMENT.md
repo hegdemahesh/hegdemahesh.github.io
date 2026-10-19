@@ -25,14 +25,14 @@ The following projects reflect extensive hands-on technical leadership across st
 
 ### 1. Projects Executed as Founder at Technoyana Digital Transformation Services Pvt. Ltd.
 
-#### A. Voxelforge AI ([srushtilabs.com/voxelforge/](https://srushtilabs.com/voxelforge/))
-- **Product Overview**: Developed Voxelforge AI, an AI-assisted generative 3D asset platform that generates modular 3D assets based on user prompt inputs.
+#### A. Aksham3d ([srushtilabs.com/aksham3d/](https://srushtilabs.com/aksham3d/))
+- **Product Overview**: Developed Aksham3d, an AI-assisted generative 3D asset platform that generates modular 3D assets based on user prompt inputs.
 - **Gaming & Visualization Integration**: Generates game-ready, low-poly modular 3D models and asset bundles optimized for immediate integration into real-time engines such as **Unreal Engine, Unity, and WebGL**.
 - **Efficiency & Prototyping**: Automates prompt-to-3D geometry conversion, texture baking, and polygon reduction, cutting 3D asset prototyping time from days to minutes.
-- **Application Link**: Live application accessible at [srushtilabs.com/voxelforge/](https://srushtilabs.com/voxelforge/).
+- **Application Link**: Live application accessible at [srushtilabs.com/aksham3d/](https://srushtilabs.com/aksham3d/).
 
 #### B. Ayam3d ([ayam3d.in](https://ayam3d.in/))
-- **Product Overview**: Extended the Voxelforge concept into **Ayam3d** (*"Ayam"* meaning Dimension in Sanskrit), a next-generation platform for parametric-based 3D model generation from natural language prompts.
+- **Product Overview**: Extended the Aksham3d concept into **Ayam3d** (*"Ayam"* meaning Dimension in Sanskrit), a next-generation platform for parametric-based 3D model generation from natural language prompts.
 - **Real-Time Generation**: Emphasizes generating structured, geometrically constrained 3D models in seconds using trained AI models.
 - **Commercial Validation**: Received early investor interest, validating the market demand for generative 3D synthesis across digital twins, games, and architecture.
 - **Current Status**: Actively under development; seeking strategic industry partners and promoters to scale the underlying AI pipeline. Concept page available at [ayam3d.in](https://ayam3d.in/).
@@ -158,7 +158,7 @@ Apart from traditional software development, led and delivered diverse technical
 - **Cybersecurity Architecture**: Enforced Multi-Factor Authentication (MFA), role-based access control (RBAC), and strict patient data protection policies.
 
 ### 3. Generative 3D Asset & Spatial AI Commercialization (SrushtiLabs / Technoyana)
-- **Product Innovation**: Founded and launched **Voxelforge AI** ([srushtilabs.com/voxelforge/](https://srushtilabs.com/voxelforge/)), generating modular 3D assets from natural language.
+- **Product Innovation**: Founded and launched **Aksham3d** ([srushtilabs.com/aksham3d/](https://srushtilabs.com/aksham3d/)), generating modular 3D assets from natural language.
 - **Game-Ready Output**: Automated geometry synthesis, texture baking, and polygon reduction for instant Unreal Engine, Unity, and WebGL integration.
 - **Parametric AI (Ayam3d)**: Developed **Ayam3d** ([ayam3d.in](https://ayam3d.in/)) for parametric 3D generation in seconds, earning early investor interest and partner validation.
 

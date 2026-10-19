@@ -36,7 +36,7 @@ const flagshipDivisions = [
     badge: 'Spatial AI & 3D Tech',
     description:
       'Pioneering AI-assisted modular 3D asset generation and spatial computing workflows. Architecting game-ready, low-poly pipelines optimized for WebGL, Unreal Engine, and Unity with automated retopology and PBR textures.',
-    pillars: ['Voxelforge AI (Modular 3D Assets)', 'Generative AI Pipelines', 'Unreal Engine & Unity Optimization', 'ayam3d Exploratory R&D'],
+    pillars: ['Aksham3d (Modular 3D Assets)', 'Generative AI Pipelines', 'Unreal Engine & Unity Optimization', 'ayam3d Exploratory R&D'],
     website: 'https://srushtilabs.com',
     websiteLabel: 'srushtilabs.com',
   },
@@ -59,12 +59,12 @@ const technoyanaPosts = [
     dateTime: '2026-08-01',
     category: 'Product & R&D Update',
     author: 'SrushtiLabs Team',
-    title: 'SrushtiLabs Showcases Voxelforge AI for Game-Ready 3D Asset Bundles',
+    title: 'SrushtiLabs Showcases Aksham3d for Game-Ready 3D Asset Bundles',
     summary:
-      'Technoyana Private Limited powers Voxelforge AI under SrushtiLabs, delivering low-poly modular 3D assets for Unreal Engine & Unity. Game developers and 3D artists can generate, retopologize, and export optimized assets within minutes.',
-    tag: 'Voxelforge AI · ayam3d R&D',
-    link: 'https://srushtilabs.com/voxelforge/',
-    linkLabel: 'Explore Voxelforge AI',
+      'Technoyana Private Limited powers Aksham3d under SrushtiLabs, delivering low-poly modular 3D assets for Unreal Engine & Unity. Game developers and 3D artists can generate, retopologize, and export optimized assets within minutes.',
+    tag: 'Aksham3d · ayam3d R&D',
+    link: 'https://srushtilabs.com/aksham3d/',
+    linkLabel: 'Explore Aksham3d',
   },
   {
     id: 'news-2',
@@ -160,7 +160,7 @@ const expertisePillars = [
   },
   {
     title: 'Generative AI & Tooling',
-    skills: 'AI 3D Generation Workflows, Voxelforge AI, ayam3d Generative R&D, Prompt & Asset Synthesis Pipelines',
+    skills: 'AI 3D Generation Workflows, Aksham3d, ayam3d Generative R&D, Prompt & Asset Synthesis Pipelines',
   },
   {
     title: 'Frontend & Systems Architecture',
@@ -214,7 +214,7 @@ export default function App() {
 
             <p className="hero-text">
               Co-Founder and Technology Leader at <strong>Technoyana Digital Transformation Services</strong>.
-              Overseeing flagship ventures including <strong>Srushtilabs</strong> (AI-assisted modular 3D assets & Voxelforge AI)
+              Overseeing flagship ventures including <strong>Srushtilabs</strong> (AI-assisted modular 3D assets & Aksham3d)
               and <strong>Twitan</strong> (high-reliability sports SaaS suite including Shutlify and Twicket).
             </p>
 
@@ -286,7 +286,7 @@ export default function App() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="mini-venture-pill"
-                    aria-label="Srushtilabs: Spatial AI & Voxelforge AI (opens in new tab)"
+                    aria-label="Srushtilabs: Spatial AI & Aksham3d (opens in new tab)"
                   >
                     <span className="pill-dot dot-srushti" aria-hidden="true">3D</span>
                     <div>
