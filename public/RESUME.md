@@ -1,78 +1,72 @@
 # Maheshchandra Hegde
 
-**Product Design Expert in Scalable Frontend Systems, UX Strategy, and Creative Technology**
+**Principal Technology Architect | Consulting CTO | Spatial AI & Enterprise Systems**  
+**20+ Years Experience · Remote Consulting, Architectural Advisory & Strategic Partnerships**
 
 **Contact**
-- (91) 9535253329
-- 7022407280
+- Bengaluru, India
+- +91 9535253329
 - hid.mahesh@gmail.com
+- Portfolio: [hegdemahesh.in](https://hegdemahesh.in/) | Studio: [technoyana.in](https://technoyana.in/) | 3D AI: [srushtilabs.com](https://srushtilabs.com/) | EdTech AI: [ebodhya.in](https://ebodhya.in/) | [LinkedIn](https://www.linkedin.com/in/maheshchandrahegde/)
 
-## SKILLS SUMMARY
+---
 
-- Versatile and hands-on Developer-Designer and Architect with extensive experience in leading software development teams and delivering end-to-end digital products.
-- Proficient in modern UI technologies including JavaScript, TypeScript, Angular, React, and Web Components, with a strong focus on building scalable, modular, and maintainable applications.
-- Holds a postgraduate degree in Human Interface Design and Development and an engineering background in Electronics and Communication, blending technical precision with user-centric design.
-- Brings a creative edge through expertise in interactive 3D, animation, 3D modeling, and UX design, enabling the development of immersive and user-centric experiences.
-- Skilled in cross-functional collaboration, agile workflows, and iterative prototyping, with a deep understanding of design-to-code pipelines that bridge creative and engineering teams.
-- Applies a strategic approach to AI-assisted development, accelerating prototyping, automation, and delivery of high-impact applications to clients.
+## Executive Profile
 
-## AWARDS AND ACKNOWLEDGEMENTS
+Principal Technology Architect and Consulting CTO with **20+ years** of hands-on experience designing distributed cloud platforms, enterprise web architectures, and production AI/3D systems. Combining an **M.S. in Computing (Human Interface Design, UK)** with a **B.E. in Electronics & Communication**, I partner with global teams and startups on remote architectural consulting, fractional CTO leadership, and end-to-end product delivery—spanning RAG & agentic AI workflows, containerized microservices, high-throughput telemetry (60 FPS clinical & stadium systems), and spatial 3D pipelines.
 
-- Received Certificate of Appreciation for Contribution towards ‘Inspiring People’, at UST Global, 2018
-- Received Certificate of Appreciation for Contribution to ‘Putting Client First’, at UST Global, 2016
-- Received Certificate of Appreciation for ‘Living the Values’, UST Global, 2015
-- Received Appreciation from Cisco for developing a facility dashboard in 2010 as an Independent Consultant.
+## Enterprise Architecture & Technical Capabilities
 
-## EXPERIENCE
+- **System Design & Enterprise Architecture:** HLD/LLD, Distributed Systems, Microservices, Micro-Frontends, Load Balancing, Message Queues & Async Workers, Event-Driven Architecture, Strangler-Fig Modernization
+- **AI Leadership & Generative AI Engineering:** AI Strategy & Roadmaps, RAG Pipelines, Vector Databases, Agentic Workflows, Structured Tool-Calling & Guardrails, Prompt Chaining, Generative 3D & Parametric CAD AI
+- **Cloud, Containerization & Performance:** Docker & Multi-Stage Containerization, AWS (EC2, ECS, S3, CloudFront), GCP/Firebase, CI/CD (GitHub Actions, GitLab CI), Performance Profiling, Web Workers, Zero-Leak Uptime, Offline PWAs
+- **Full-Stack, Data & Spatial 3D:** TypeScript, React, Next.js, Angular, LitElement Web Components, Node.js (Express, NestJS), Python, PostgreSQL, MongoDB, GraphQL, gRPC, Three.js / WebGL, Blender Automation, WCAG 2.1/2.2 AA, RBAC/MFA
 
-### Cyient Limited — Senior Technical Lead React/NodeJS
-**NOV 2023 - MAR 2025**
-Worked in developing a React-based web application for the healthcare product by Philips Bangalore called Intellispace Critical Care and Anesthesia.
+---
 
-### Technoyana Digital Transformation Services (technoyana.in) — Co-Founder, Director
-**MAY 2021 - OCT 2023**
-Co-founded and worked as a Director. Developed web and mobile applications using Ionic, Angular, React, and React Native. Led a team to successfully deliver a fintech app and a product listing/search app that were highly appreciated by clients.
+## Current Leadership, Ventures & Strategic Partnerships
 
-### Ness Technologies, Bangalore — Development Lead
-**OCT 2019 - APRIL 2020**
-Developed and architected an Angular UI application. Ensured the application met accessibility and security standards while guiding the team toward successful completion with UI design best practices.
+### Technoyana Digital Transformation Services Pvt. Ltd. — Founder & Principal Technology Architect
+**May 2021 – Present · Bengaluru & Sirsi, India ([technoyana.in](https://technoyana.in/))**
+- Operate an independent engineering practice and product lab leveraging an **elastic talent network of 20+ senior IT consultants** engaged on demand (non-employee contractor model) alongside an academic R&D Center of Excellence with **RVCE & RVITM**.
+- **SrushtiLabs — Aksham3D ([srushtilabs.com/aksham3d/](https://srushtilabs.com/aksham3d/)):** Architected an AI modular 3D asset & mesh platform featuring automated Blender remeshing, automated PBR baking (*Chitra PBR*), and game-ready glTF/FBX export for Unreal Engine, Unity, and WebGL—compressing environment blockout, retopology, and PBR texturing from multi-hour manual workflows into minutes (**~5–10× faster game & visualization prototyping**) and cutting browser WebGL memory by **~80%** via object pooling and resource disposal.
+- **SrushtiLabs — Ayam3D ([ayam3d.in](https://ayam3d.in/)):** Built a deterministic parametric AI CAD & constraint modeling engine converting text prompts and sketches into exact B-Rep solids, feature trees, and engineering STEP files in seconds, eliminating polygon cleanup overhead.
+- **Twitan Sports SaaS ([twitan.com](https://twitan.com/)) & Industrial Systems:** Delivered **Shutlify** (Badminton OS) and **Twicket** with offline-first IndexedDB write-ahead logging and async sync ensuring **100% courtside scoring continuity** at venues like HBL Sirsi; engineered CNC machine controller UIs, CAD/CAM toolpath automation, real-time WebGL 3D digital twins, and escrow-backed settlement apps.
 
-### Moonraft Innovation Labs, Bangalore — UI Architect
-**MAY 2019 - JULY 2019**
-Led a team to develop a mobile app for TLC group of hotels. Designed and developed a UI design system using the LitElement library so multiple UI teams could reuse a cross-platform component library.
+### eBodhya Technologies Private Limited — Consulting CTO & Equity Technical Partner (Part-Time)
+**2026 – Present · Bengaluru, India · Strategic Partnership via Technoyana ([ebodhya.in](https://ebodhya.in/))**
+- Partnering on a part-time equity and revenue-share basis (non-salaried consulting model) to architect an AI-powered **Academic Operating System** across CBSE, ICSE/ISC, and IB curricula—unifying 5 modules (**Content Studio, Educator Workspace, Academic Analytics, Remediation System, Group Management**)—currently in active development and onboarding its initial cohort of institutional clients.
+- Architected curriculum-aligned **RAG pipelines, vector databases, and agentic AI workflows** with structured schema guardrails, rubric-based evaluation, and teacher-in-the-loop approval; engineered containerized microservices, async job queues, load-balanced APIs, and CI/CD automation.
 
-### UST Global, Bangalore — Associate Project Manager
-**APRIL 2018 - FEB 2019**
-Led a UI team to successfully kickstart and complete multiple UI projects. Designed, developed, and managed single page Angular UI applications and dashboards for Cisco Systems India Private Ltd.
+---
 
-### UST Global, Bangalore — Senior Systems Analyst
-**FEB 2015 - MARCH 2018**
-Handled multiple UI development projects and worked on UI technologies including Angular and Flex.
+## Enterprise & Consulting Experience
 
-### ThoughtFocus, Bangalore — UI / UX Tech Lead
-**OCT 2011 - MARCH 2014**
-Prototyped, designed, and developed applications using HTML, CSS, Adobe Flex, and Flash. Established a process of involving users early through mockups and prototypes prior to product delivery.
+### Cyient Limited / Philips Healthcare — Senior Technical Lead (React / Node.js)
+**Nov 2023 – Mar 2025 · Bengaluru, India** *(Concurrent Advisory Oversight at Technoyana)*
+- Led web-tier architecture for Philips IntelliSpace Critical Care & Anesthesia (ICCA) clinical software deployed in 24/7 hospital ICUs and anesthesia departments globally.
+- Offloaded 50Hz streaming patient telemetry into Web Workers with virtualized canvas rendering, sustaining a locked **60 FPS and zero memory leaks** under continuous bedside operation while enforcing MFA, RBAC, XSS prevention, and strict HIPAA/PHI compliance.
 
-### InnoBrik, Bangalore — Technical Leader, Co-Founder
-**FEB 2011 - JAN 2015**
-Co-founded and held multiple lead technical roles in the startup.
+### UST Global / Cisco Systems — Associate Project Manager & Senior Systems Analyst
+**Feb 2015 – Feb 2019 · Bengaluru, India & Global Stadium Deployments**
+- Executed a 4-year incremental Strangler-Fig modernization of **Cisco Stadium Vision Director** from Adobe Flash/Flex to modular Angular and React micro-frontends via inter-runtime bridges—delivering sprint-by-sprint upgrades with **zero downtime** across international sporting venues.
+- Managed cross-functional agile squads and earned three consecutive **UST Global Certificates of Excellence (2015, 2016, 2018)**.
 
-### Independent Consultant, Bangalore — User Experience Designer and Adobe Flex Developer
-**APR 2008 - FEB 2011**
-Worked as an independent consultant for companies like DGLogik, CISCO, Vodafone, and ThoughtFocus. Delivered creative dashboards, visualization solutions, and engaging UI projects.
+### Selected Prior Roles (2011 – 2020)
+- **Ness Digital Engineering — Development Lead** *(Oct 2019 – Apr 2020)*: Architected an Angular/TypeScript/Node.js entertainment management SPA on AWS with WCAG 2.1 AA compliance and automated CI/CD production delivery.
+- **Moonraft Innovation Labs (UST Global) — User Interface Architect** *(May 2019 – Jul 2019)*: Engineered a cross-framework npm UI Design System (LitElement Web Components, React, Angular) eliminating squad duplication, plus an Ionic/Angular guest app for TLC Group of Hotels.
+- **InnoBrik Software Technologies — Co-Founder & Technical Leader** *(Feb 2011 – Jan 2015)*: Co-founded startup practice, directing product architecture, technology evaluation, and full-cycle web/mobile delivery for early-stage ventures.
+- **ThoughtFocus Technologies — UI Architect & Tech Lead** *(Oct 2011 – Mar 2014)*: Architected an interactive 3D Aftermarket Parts Explorer spanning millions of industrial SKUs, rapid prototyping pipelines, and dairy logistics apps.
 
-- Designed and developed the ‘Facility Dashboard’ at CISCO using Adobe Flex and Flash.
-- Delivered rich internet applications, architectural visualization, 3D modeling, 3D walkthroughs, and CAD services.
+### Earlier Foundational Experience (2004 – 2011)
+- **Independent Consultant — Cisco Systems & Vodafone** *(Apr 2008 – Feb 2011)*: Built the Cisco Campus Unified BMS Facility Dashboard (AHUs, chillers, power telemetry), earning a **Cisco Certificate of Appreciation (2010)**, plus Vodafone network dashboards.
+- **CAE Simulation Technologies — Visual Database Developer** *(Sep 2007 – Apr 2008)*: Engineered synthetic 3D terrain models and procedural runway textures for military/civil flight simulators at locked 60 FPS budgets.
+- **Cognizant Technology Solutions — Programmer Analyst Trainee** *(Apr 2004 – Dec 2004)*: Maintained mainframe, COBOL, and DB2 systems for the DUNSLINK commercial credit platform.
 
-### CAE Simulation Technologies, Bangalore — Visual Database Developer
-**SEP 2007 - APR 2008**
-Worked on 3D modeling for military and civil aircraft simulators.
+---
 
-### Cognizant, Chennai — Programmer Analyst Trainee
-**APR 2004 - DEC 2004**
-Part of a support team for a project called DUNSLINK. Worked on DB2, COBOL, and mainframes.
+## Education & Key Honors
 
-## EDUCATION
-
-- Robert Gordon University Scotland, United Kingdom — MS in Computing
-- Bapuji Institute of Engineering & Technology, Davanagere — Bachelor of Engineering (E&C)
+- **Master of Science (M.S.) in Computing** — Robert Gordon University, Aberdeen, Scotland, UK (2005–2006) · Specialization: Human Interface Design & Development
+- **Bachelor of Engineering (B.E.) in ECE** — Bapuji Institute of Engineering & Technology (BIET), Davanagere, India (1999–2003) · Electronics & Communication
+- **Honors:** UST Global Certificates of Excellence (2015, 2016, 2018); Cisco Certificate of Appreciation (2010)

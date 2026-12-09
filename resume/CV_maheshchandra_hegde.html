@@ -2,17 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Maheshchandra Hegde - Resume | Fractional CTO & Principal Architect</title>
+<title>Maheshchandra Hegde — Principal Technology Architect &amp; Consulting CTO</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   @page {
     size: A4 portrait;
-    margin: 10mm 12mm 10mm 12mm;
-    @bottom-right {
-      content: counter(page);
-    }
+    margin: 10.5mm 12.5mm 10.5mm 12.5mm;
   }
   * {
     box-sizing: border-box;
@@ -22,17 +19,21 @@
   body {
     font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     color: #1e293b;
-    line-height: 1.44;
-    font-size: 9.2pt;
-    font-weight: 350;
+    line-height: 1.42;
+    font-size: 9pt;
+    font-weight: 400;
     margin: 0;
     padding: 0;
     background: #ffffff;
   }
+  code {
+    font-family: inherit;
+    font-weight: 500;
+  }
   a {
-    color: #0284c7;
+    color: #0369a1;
     text-decoration: none;
-    font-weight: 400;
+    font-weight: 500;
   }
   a:hover {
     text-decoration: underline;
@@ -40,84 +41,72 @@
 
   /* HEADER */
   .header-card {
-    border-bottom: 2px solid #0284c7;
+    border-bottom: 2px solid #0369a1;
     padding-bottom: 7px;
-    margin-bottom: 9px;
+    margin-bottom: 8px;
+  }
+  .header-top {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 14px;
+    align-items: baseline;
+    gap: 12px;
   }
-  .header-info {
-    flex-grow: 1;
-  }
-  .header-info h1 {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 20pt;
+  .header-card h1 {
+    font-size: 19pt;
     font-weight: 700;
-    margin: 0 0 2px 0;
+    margin: 0;
     color: #0f172a;
     letter-spacing: -0.4px;
   }
+  .header-badge {
+    font-size: 8pt;
+    font-weight: 600;
+    color: #0369a1;
+    background: #e0f2fe;
+    padding: 2px 8px;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
   .header-headline {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 10.8pt;
-    font-weight: 500;
-    color: #0284c7;
-    margin-bottom: 4px;
-    letter-spacing: 0.1px;
+    font-size: 10.3pt;
+    font-weight: 600;
+    color: #0369a1;
+    margin: 2px 0 4px 0;
   }
   .header-meta {
-    font-size: 8.6pt;
-    font-weight: 350;
+    font-size: 8.3pt;
     color: #475569;
-    line-height: 1.48;
+    line-height: 1.45;
   }
   .header-meta strong {
-    font-weight: 500;
-    color: #1e293b;
-  }
-  .photo-box {
-    width: 80px;
-    height: 100px;
-    border-radius: 5px;
-    overflow: hidden;
-    flex-shrink: 0;
-    border: 2px solid #cbd5e1;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.06);
-  }
-  .photo-box img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+    font-weight: 600;
+    color: #0f172a;
   }
 
   /* SECTION TITLES */
   h2.section-title {
-    font-family: 'Plus Jakarta Sans', sans-serif;
     color: #0f172a;
-    font-size: 10pt;
-    font-weight: 600;
+    font-size: 9.6pt;
+    font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.7px;
-    border-bottom: 1.5px solid #0284c7;
-    padding-bottom: 2px;
-    margin-top: 9px;
-    margin-bottom: 5px;
+    letter-spacing: 0.65px;
+    border-bottom: 1.5px solid #0369a1;
+    padding-bottom: 2.5px;
+    margin-top: 10px;
+    margin-bottom: 6px;
     page-break-after: avoid;
   }
 
-  /* SUMMARY & CALLOUT */
+  /* SUMMARY */
   .summary-text {
-    font-size: 9.1pt;
-    font-weight: 350;
+    font-size: 8.9pt;
     color: #334155;
     line-height: 1.44;
-    margin-bottom: 5px;
-    text-align: justify;
+    margin: 0 0 7px 0;
+    text-align: left;
   }
   .summary-text strong {
-    font-weight: 500;
+    font-weight: 600;
     color: #0f172a;
   }
 
@@ -125,95 +114,93 @@
   .skills-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 5px 12px;
-    margin-bottom: 7px;
+    gap: 6px 10px;
+    margin-bottom: 8px;
   }
   .skill-group {
     background: #f8fafc;
     border: 1px solid #e2e8f0;
-    border-left: 3px solid #0284c7;
+    border-left: 3px solid #0369a1;
     border-radius: 4px;
-    padding: 4.5px 7.5px;
+    padding: 5.5px 8.5px;
     page-break-inside: avoid;
   }
   .skill-group strong {
     display: block;
-    font-size: 8.7pt;
-    font-weight: 600;
+    font-size: 8.6pt;
+    font-weight: 700;
     color: #0f172a;
-    margin-bottom: 1px;
+    margin-bottom: 2px;
   }
   .skill-group span {
     font-size: 8.2pt;
-    font-weight: 350;
-    color: #475569;
-    line-height: 1.32;
+    color: #334155;
+    line-height: 1.35;
     display: block;
   }
 
   /* EXPERIENCE ITEMS */
   .exp-item {
-    margin-bottom: 6px;
+    margin-bottom: 8px;
     page-break-inside: avoid;
   }
   .exp-header {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
-    margin-bottom: 1px;
+    gap: 8px;
+    margin-bottom: 1.5px;
   }
   .exp-role {
-    font-size: 9.5pt;
-    font-weight: 600;
+    font-size: 9.4pt;
+    font-weight: 700;
     color: #0f172a;
   }
   .exp-company {
-    font-size: 9.5pt;
+    font-size: 9.4pt;
     font-weight: 600;
-    color: #0284c7;
+    color: #0369a1;
   }
   .exp-tenure {
-    font-size: 8.4pt;
-    font-weight: 400;
-    color: #64748b;
+    font-size: 8.3pt;
+    font-weight: 500;
+    color: #475569;
     white-space: nowrap;
   }
   .exp-subhead {
-    font-size: 8.3pt;
-    font-weight: 350;
-    color: #64748b;
-    font-style: normal;
-    margin-bottom: 2px;
+    font-size: 8.2pt;
+    color: #475569;
+    margin-bottom: 3px;
   }
   ul.exp-bullets {
-    margin: 2px 0 3px 14px;
+    margin: 2px 0 4px 14px;
     padding: 0;
   }
   ul.exp-bullets li {
-    font-size: 8.9pt;
-    font-weight: 350;
+    font-size: 8.7pt;
     color: #334155;
     line-height: 1.4;
-    margin-bottom: 2px;
+    margin-bottom: 2.5px;
   }
   ul.exp-bullets li strong {
-    font-weight: 500;
+    font-weight: 600;
     color: #0f172a;
   }
 
-  /* SUB-DIVISIONS (Technoyana SrushtiLabs & Twitan) */
-  .sub-division {
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
-    border-radius: 4px;
-    padding: 5px 8px;
-    margin: 3px 0 4px 0;
+  /* COMPACT PRIOR ROLES */
+  .compact-list {
+    margin: 3px 0 6px 14px;
+    padding: 0;
   }
-  .sub-division-title {
-    font-size: 8.8pt;
+  .compact-list li {
+    font-size: 8.55pt;
+    color: #334155;
+    line-height: 1.4;
+    margin-bottom: 3.5px;
+  }
+  .compact-list li strong {
     font-weight: 600;
-    color: #0369a1;
-    margin-bottom: 2px;
+    color: #0f172a;
   }
 
   /* EDUCATION & AWARDS */
@@ -226,21 +213,21 @@
     background: #f8fafc;
     border: 1px solid #e2e8f0;
     border-radius: 4px;
-    padding: 4.5px 7.5px;
-    margin-bottom: 3px;
+    padding: 6px 9px;
+    margin-bottom: 5px;
     page-break-inside: avoid;
   }
   .edu-card h4, .award-card h4 {
-    margin: 0 0 1px 0;
-    font-size: 8.8pt;
+    margin: 0 0 2px 0;
+    font-size: 8.7pt;
     color: #0f172a;
-    font-weight: 600;
+    font-weight: 700;
   }
   .edu-card p, .award-card p {
     margin: 0;
     font-size: 8.2pt;
-    font-weight: 350;
     color: #475569;
+    line-height: 1.36;
   }
 
   .page-break {
@@ -252,233 +239,141 @@
 
 <!-- HEADER -->
 <header class="header-card">
-  <div class="header-info">
+  <div class="header-top">
     <h1>MAHESHCHANDRA HEGDE</h1>
-    <div class="header-headline">Chief Technology Officer (CTO) | Enterprise Architect | Creative Technologist</div>
-    <div class="header-meta">
-      <strong>Bangalore, India</strong> &nbsp;|&nbsp; 
-      <span>+91 9535253329 / +91 7022407280</span> &nbsp;|&nbsp; 
-      <a href="mailto:hid.mahesh@gmail.com">hid.mahesh@gmail.com</a><br>
-      Portfolio: <a href="https://hegdemahesh.in" target="_blank">hegdemahesh.in</a> &nbsp;|&nbsp; 
-      Technoyana: <a href="https://technoyana.in" target="_blank">technoyana.in</a> &nbsp;|&nbsp; 
-      LinkedIn: <a href="https://www.linkedin.com/in/maheshchandrahegde/" target="_blank">linkedin.com/in/maheshchandrahegde</a>
-    </div>
+    <span class="header-badge">20+ Years Experience · Remote Consulting &amp; Architecture</span>
   </div>
-  <div class="photo-box">
-    <img src="C:/Users/Mahesh/Documents/GitHub/hegdemahesh.github.io/maheshForResume.jpg" alt="Maheshchandra Hegde">
+  <div class="header-headline">Principal Technology Architect | Consulting CTO | Spatial AI &amp; Enterprise Systems</div>
+  <div class="header-meta">
+    <strong>Bengaluru, India</strong> &nbsp;|&nbsp;
+    <span>+91 9535253329</span> &nbsp;|&nbsp;
+    <a href="mailto:hid.mahesh@gmail.com">hid.mahesh@gmail.com</a><br>
+    Portfolio: <a href="https://hegdemahesh.in" target="_blank">hegdemahesh.in</a> &nbsp;|&nbsp;
+    Studio: <a href="https://technoyana.in" target="_blank">technoyana.in</a> &nbsp;|&nbsp;
+    3D AI: <a href="https://srushtilabs.com" target="_blank">srushtilabs.com</a> &nbsp;|&nbsp;
+    EdTech AI: <a href="https://ebodhya.in" target="_blank">ebodhya.in</a> &nbsp;|&nbsp;
+    LinkedIn: <a href="https://www.linkedin.com/in/maheshchandrahegde/" target="_blank">linkedin.com/in/maheshchandrahegde</a>
   </div>
 </header>
 
 <!-- EXECUTIVE SUMMARY -->
 <section>
-  <h2 class="section-title">Executive Profile & Summary</h2>
-  <div class="summary-text">
-    <strong>Versatile Technology Leader, Enterprise Architect, and Product Strategist</strong> with <strong>18+ years</strong> of track record architecting high-performance digital products, distributed cloud platforms, and immersive spatial 3D systems. Expert in <strong>React, Angular, TypeScript, Node.js, Web Components (LitElement), Cloud architectures (GCP/Firebase, AWS)</strong>, and resilient offline-first PWAs. Dual-disciplined background blending Human Interface Design (<strong>M.S. in Computing, UK</strong>) with Electronics & Communication Engineering (<strong>B.E.</strong>), uniquely bridging high-level executive business strategy with deep, hands-on architectural rigor.
-  </div>
-  <div class="summary-text">
-    Currently serving as <strong>Chief Technology Officer (CTO) at eBodhya Technologies</strong>, spearheading the platform architecture, AI evaluation engines, and engineering execution for an Academic Intelligence Operating System, alongside leading <strong>Technoyana Digital Transformation Services</strong> as Founder & CTO (incubating deep-tech product studios including <strong>SrushtiLabs</strong>' generative 3D platforms, Aksham3d, Ayam3d, and <strong>Twitan</strong>'s high-reliability sports SaaS suite, Shutlify & Twicket). Proven background executing mission-critical enterprise modernizations (4-year zero-downtime migration of Cisco Stadium Vision Director), clinical ICU software (Philips Healthcare ICCA), and cross-framework UI design systems.
-  </div>
+  <h2 class="section-title">Executive Profile</h2>
+  <p class="summary-text">
+    <strong>Principal Technology Architect and Consulting CTO</strong> with <strong>20+ years</strong> of hands-on experience designing distributed cloud platforms, enterprise web architectures, and production AI/3D systems. Combining an <strong>M.S. in Computing (Human Interface Design, UK)</strong> with a <strong>B.E. in Electronics &amp; Communication</strong>, I partner with global teams and startups on <strong>remote architectural consulting, fractional CTO leadership, and end-to-end product delivery</strong>—spanning RAG &amp; agentic AI workflows, containerized microservices, high-throughput telemetry (60 FPS clinical &amp; stadium systems), and spatial 3D pipelines.
+  </p>
 </section>
 
 <!-- CORE COMPETENCIES -->
 <section>
-  <h2 class="section-title">Core Competencies & Technical Mastery</h2>
+  <h2 class="section-title">Enterprise Architecture &amp; Technical Capabilities</h2>
   <div class="skills-container">
     <div class="skill-group">
-      <strong>Executive & Technical Leadership</strong>
-      <span>Chief Technology Officer (CTO), Enterprise Architecture, System Modernization, AI Roadmaps, Agile/Scrum, Engineering Governance</span>
+      <strong>System Design &amp; Enterprise Architecture</strong>
+      <span>HLD/LLD, Distributed Systems, Microservices, Micro-Frontends, Load Balancing, Message Queues &amp; Async Workers, Event-Driven Architecture, Strangler-Fig Modernization</span>
     </div>
     <div class="skill-group">
-      <strong>Frontend & Web Systems</strong>
-      <span>React, TypeScript, Angular, Web Components (LitElement), Next.js, Vite, Redux, Modern JavaScript (ES6+), HTML5/CSS3, WCAG 2.1 AA</span>
+      <strong>AI Leadership &amp; Generative AI Engineering</strong>
+      <span>AI Strategy &amp; Roadmaps, RAG Pipelines, Vector Databases, Agentic Workflows, Structured Tool-Calling &amp; Guardrails, Prompt Chaining, Generative 3D &amp; Parametric CAD AI</span>
     </div>
     <div class="skill-group">
-      <strong>AI, Spatial Computing & 3D Tech</strong>
-      <span>Generative 3D Asset Creation, Mesh Synthesis, Automated Retopology, Tileable PBR Textures & Upscaling, Three.js, WebGL, 3ds Max, Blender</span>
+      <strong>Cloud, Containerization &amp; Performance</strong>
+      <span>Docker &amp; Multi-Stage Containerization, AWS (EC2, ECS, S3, CloudFront), GCP/Firebase, CI/CD (GitHub Actions, GitLab CI), Performance Profiling, Web Workers, Zero-Leak Uptime, Offline PWAs</span>
     </div>
     <div class="skill-group">
-      <strong>Cloud, Backend & Offline Architecture</strong>
-      <span>Node.js, Express, Firebase / Google Cloud Platform (GCP), AWS, REST APIs, Micro-frontends, PWA (Offline-first / IndexedDB)</span>
-    </div>
-    <div class="skill-group">
-      <strong>Enterprise Security & Reliability</strong>
-      <span>Strict Healthcare Security (MFA, RBAC, XSS Prevention), HIPAA/PHI Data Protection, Zero Memory-Leak Continuous Clinical Uptime</span>
-    </div>
-    <div class="skill-group">
-      <strong>Design Systems & UX Strategy</strong>
-      <span>Enterprise UI Design Systems, Design-to-Code Automation, Interactive Prototyping, Figma, Adobe XD, Photoshop, Human-Interface Design</span>
+      <strong>Full-Stack, Data &amp; Spatial 3D</strong>
+      <span>TypeScript, React, Next.js, Angular, LitElement Web Components, Node.js (Express, NestJS), Python, PostgreSQL, MongoDB, GraphQL, gRPC, Three.js / WebGL, Blender Automation, WCAG 2.1/2.2 AA, RBAC/MFA</span>
     </div>
   </div>
 </section>
 
-<!-- PROFESSIONAL EXPERIENCE -->
+<!-- CURRENT LEADERSHIP & CONSULTING VENTURES -->
 <section>
-  <h2 class="section-title">Professional Experience</h2>
+  <h2 class="section-title">Current Leadership, Ventures &amp; Strategic Partnerships</h2>
 
-  <!-- eBodhya -->
   <div class="exp-item">
     <div class="exp-header">
       <div>
-        <span class="exp-role">Chief Technology Officer (CTO)</span> — 
-        <span class="exp-company">eBodhya Technologies Private Limited</span>
-      </div>
-      <span class="exp-tenure">Sep 2026 – Present</span>
-    </div>
-    <div class="exp-subhead">Bengaluru, India · Academic Intelligence Operating System & EdTech SaaS Platform</div>
-    <ul class="exp-bullets">
-      <li>Spearhead the long-term technology vision, system architecture, and product engineering roadmap for eBodhya's proprietary Academic Intelligence Operating System.</li>
-      <li>Architect core generative and structured AI evaluation workflows—unifying dynamic question banks, automated grading pipelines, and real-time student learning analytics into an institutional source of truth.</li>
-      <li>Direct end-to-end cloud infrastructure, API architectures, data protection standards, and CI/CD automation, ensuring high-concurrency reliability and rapid deployment across educational institutions.</li>
-    </ul>
-  </div>
-
-  <!-- Technoyana -->
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <span class="exp-role">Founder & Chief Technology Officer (CTO)</span> — 
+        <span class="exp-role">Founder &amp; Principal Technology Architect</span> —
         <span class="exp-company">Technoyana Digital Transformation Services Pvt. Ltd.</span>
       </div>
       <span class="exp-tenure">May 2021 – Present</span>
     </div>
-    <div class="exp-subhead">Bengaluru, India · Enterprise Product Engineering, Spatial AI & High-Reliability SaaS Studio</div>
+    <div class="exp-subhead">Bengaluru &amp; Sirsi, India · Product Lab &amp; Consulting Practice (<a href="https://technoyana.in" target="_blank">technoyana.in</a>) · Elastic Distributed Consultant Model</div>
     <ul class="exp-bullets">
-      <li>Direct end-to-end technology vision, cloud architecture, and product engineering across Technoyana's incubator portfolio and enterprise consulting initiatives.</li>
-      <li>
-        <strong>SrushtiLabs (Spatial AI & 3D Tech Division) | <a href="https://srushtilabs.com/aksham3d/" target="_blank">srushtilabs.com</a></strong>:
-        <ul style="margin: 2px 0 2px 14px;">
-          <li>Architected <strong>Aksham3d</strong> (<a href="https://srushtilabs.com/aksham3d/" target="_blank">srushtilabs.com/aksham3d/</a>), a generative 3D asset platform producing modular, low-poly 3D models and asset bundles optimized for real-time engines including Unreal Engine, Unity, and WebGL.</li>
-          <li>Engineered <strong>Ayam3d</strong> (<a href="https://ayam3d.in/" target="_blank">ayam3d.in/</a>), a parametric AI 3D mesh synthesis engine transforming natural language prompts into production 3D assets with automated retopology and tileable PBR texture pipelines; secured early investor validation.</li>
-        </ul>
-      </li>
-      <li>
-        <strong>Twitan (Sports SaaS Studio) | <a href="https://twitan.com" target="_blank">twitan.com</a></strong>:
-        <ul style="margin: 2px 0 2px 14px;">
-          <li>Architected <strong>Shutlify (Badminton OS)</strong>, an end-to-end tournament management platform featuring automated knockout/round-robin fixture engines, live court arbitration, multi-court scheduling, and offline-first PWA resilience for unreliable venue networks (deployed at tournaments like HBL Sirsi).</li>
-          <li>Developed <strong>Twicket</strong>, a high-fidelity real-time scoring and match statistics engine for cricket tournaments.</li>
-        </ul>
-      </li>
-      <li><strong>Specialized Multi-Disciplinary Engineering</strong>: Designed customized CNC machine controller interfaces and automated CAD/CAM toolpath generation pipelines; delivered architectural 3D simulations and an escrow-backed financial parking payment application with secure transaction settlement.</li>
+      <li>Operate an independent engineering practice and product lab leveraging an <strong>elastic talent network of 20+ senior IT consultants</strong> engaged on demand (non-employee contractor model) alongside an academic R&amp;D Center of Excellence with <strong>RVCE &amp; RVITM</strong>.</li>
+      <li><strong>SrushtiLabs — Aksham3D (<a href="https://srushtilabs.com/aksham3d/" target="_blank">srushtilabs.com/aksham3d/</a>)</strong>: Architected an AI modular 3D asset &amp; mesh platform featuring automated Blender remeshing, automated PBR baking (<em>Chitra PBR</em>), and game-ready <code>glTF</code>/<code>FBX</code> export for Unreal Engine, Unity, and WebGL—compressing environment blockout, retopology, and PBR texturing from multi-hour manual workflows into minutes (<strong>~5–10× faster game &amp; visualization prototyping</strong>) and cutting browser WebGL memory by <strong>~80%</strong> via object pooling and resource disposal.</li>
+      <li><strong>SrushtiLabs — Ayam3D (<a href="https://ayam3d.in" target="_blank">ayam3d.in</a>)</strong>: Built a deterministic parametric AI CAD &amp; constraint modeling engine converting text prompts and sketches into exact B-Rep solids, feature trees, and engineering <code>STEP</code> files in seconds, eliminating polygon cleanup overhead.</li>
+      <li><strong>Twitan Sports SaaS (<a href="https://twitan.com" target="_blank">twitan.com</a>) &amp; Industrial Systems</strong>: Delivered <strong>Shutlify</strong> (Badminton OS) and <strong>Twicket</strong> with offline-first IndexedDB write-ahead logging and async sync ensuring <strong>100% courtside scoring continuity</strong> at venues like HBL Sirsi; engineered CNC machine controller UIs, CAD/CAM toolpath automation, real-time WebGL 3D digital twins, and escrow-backed settlement apps.</li>
     </ul>
   </div>
 
-  <!-- Cyient / Philips -->
   <div class="exp-item">
     <div class="exp-header">
       <div>
-        <span class="exp-role">Senior Technical Lead (React / Node.js)</span> — 
+        <span class="exp-role">Consulting CTO &amp; Equity Technical Partner (Part-Time)</span> —
+        <span class="exp-company">eBodhya Technologies Private Limited</span>
+      </div>
+      <span class="exp-tenure">2026 – Present</span>
+    </div>
+    <div class="exp-subhead">Bengaluru, India · Strategic Partnership via Technoyana (<a href="https://ebodhya.in" target="_blank">ebodhya.in</a>) · Active Development &amp; Initial Client Onboarding</div>
+    <ul class="exp-bullets">
+      <li>Partnering on a part-time equity and revenue-share basis (non-salaried consulting model) to architect an AI-powered <strong>Academic Operating System</strong> across CBSE, ICSE/ISC, and IB curricula—unifying 5 modules: <strong>Content Studio, Educator Workspace, Academic Analytics, Remediation System, and Group Management</strong>—currently onboarding its initial cohort of institutional clients.</li>
+      <li>Architected curriculum-aligned <strong>RAG pipelines, vector databases, and agentic AI workflows</strong> with structured schema guardrails, rubric-based evaluation, and teacher-in-the-loop approval; engineered containerized microservices, async job queues, load-balanced APIs, and CI/CD automation.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="page-break"></div>
+
+<!-- ENTERPRISE & CONSULTING EXPERIENCE -->
+<section>
+  <h2 class="section-title">Enterprise &amp; Consulting Experience</h2>
+
+  <div class="exp-item">
+    <div class="exp-header">
+      <div>
+        <span class="exp-role">Senior Technical Lead (React / Node.js)</span> —
         <span class="exp-company">Cyient Limited / Philips Healthcare</span>
       </div>
       <span class="exp-tenure">Nov 2023 – Mar 2025</span>
     </div>
-    <div class="exp-subhead">Bengaluru, India · Philips IntelliSpace Critical Care & Anesthesia (ICCA) · Mission-Critical ICU Software</div>
+    <div class="exp-subhead">Bengaluru, India · Philips IntelliSpace Critical Care &amp; Anesthesia (ICCA) · Concurrent Advisory Oversight at Technoyana</div>
     <ul class="exp-bullets">
-      <li>Led web-tier engineering and frontend architecture for Philips ICCA clinical software deployed in hospital ICUs and anesthesia departments globally.</li>
-      <li>Ensured 24/7 continuous clinical reliability with zero memory leaks and sub-second UI responsiveness under dense, real-time streaming patient telemetry.</li>
-      <li>Strictly enforced enterprise healthcare security policies including Multi-Factor Authentication (MFA), Cross-Site Scripting (XSS) prevention, granular Role-Based Access Control (RBAC), and strict patient data privacy compliance.</li>
-      <li>Governed code quality, architectural standards, automated regression testing, and modular micro-frontends across distributed agile squads.</li>
+      <li>Led web-tier architecture for Philips ICCA clinical software deployed in 24/7 hospital ICUs and anesthesia departments globally.</li>
+      <li>Offloaded 50Hz streaming patient telemetry into <strong>Web Workers</strong> with virtualized canvas rendering, sustaining a locked <strong>60 FPS and zero memory leaks</strong> under continuous bedside operation while enforcing MFA, RBAC, XSS prevention, and strict HIPAA/PHI compliance.</li>
     </ul>
   </div>
 
-  <!-- Ness Digital Engineering -->
   <div class="exp-item">
     <div class="exp-header">
       <div>
-        <span class="exp-role">Development Lead / Senior Analyst</span> — 
-        <span class="exp-company">Ness Digital Engineering</span>
-      </div>
-      <span class="exp-tenure">Oct 2019 – Apr 2020</span>
-    </div>
-    <div class="exp-subhead">Bengaluru, India · Entertainment Management Application (Angular / AWS / Node.js)</div>
-    <ul class="exp-bullets">
-      <li>Architected the complete single-page application structure using Angular, TypeScript, Node.js, and AWS cloud infrastructure.</li>
-      <li>Enforced strict accessibility standards (WCAG 2.1 AA), frontend security best practices, and code quality linters across the engineering squad.</li>
-      <li>Took technical ownership of the CI/CD deployment pipelines, successfully delivering the application to client production on schedule.</li>
-    </ul>
-  </div>
-
-  <!-- Moonraft Innovation Labs -->
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <span class="exp-role">User Interface Architect</span> — 
-        <span class="exp-company">Moonraft Innovation Labs (Unit of UST Global)</span>
-      </div>
-      <span class="exp-tenure">May 2019 – Jul 2019</span>
-    </div>
-    <div class="exp-subhead">Bengaluru, India · Enterprise UI Design System & Mobile Engineering</div>
-    <ul class="exp-bullets">
-      <li>Architected and engineered a centralized <strong>Cross-Framework UI Design System</strong> using <strong>LitElement (Web Components), React, and Angular</strong>, packaged and distributed via npm.</li>
-      <li>Completely eliminated component duplication across multiple engineering squads, ensuring seamless brand coherence and automated upgradability.</li>
-      <li>Led the mobile application development squad building a high-performance cross-platform guest booking app for <strong>TLC Group of Hotels</strong> using Ionic and Angular.</li>
-    </ul>
-  </div>
-
-  <!-- UST Global / Cisco -->
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <span class="exp-role">Associate Project Manager & Senior Systems Analyst</span> — 
+        <span class="exp-role">Associate Project Manager &amp; Senior Systems Analyst</span> —
         <span class="exp-company">UST Global / Cisco Systems</span>
       </div>
       <span class="exp-tenure">Feb 2015 – Feb 2019</span>
     </div>
-    <div class="exp-subhead">Bengaluru, India & Global Deployment · Cisco Stadium Vision Director (4+ Years Dedicated Tenure)</div>
+    <div class="exp-subhead">Bengaluru, India &amp; Global Stadium Deployments · Cisco Stadium Vision Director (4 Years Dedicated Tenure)</div>
     <ul class="exp-bullets">
-      <li>Led the phased, zero-downtime legacy modernization of <strong>Cisco Stadium Vision Director</strong> from legacy Adobe Flash/Flex to modern <strong>Angular and React</strong> modules across premier international sporting stadiums.</li>
-      <li>Architected hybrid micro-frontend bridges allowing legacy and modern components to coexist, preventing any disruption to live stadium operations.</li>
-      <li>Managed cross-functional agile teams delivering single-page operational dashboards that substantially improved venue operational efficiency.</li>
-      <li>Awarded three consecutive <strong>UST Global Certificates of Excellence (2015, 2016, 2018)</strong> for client-first commitment and outstanding engineering delivery.</li>
+      <li>Executed a 4-year incremental <strong>Strangler-Fig modernization</strong> of Cisco Stadium Vision Director from Adobe Flash/Flex to modular Angular and React micro-frontends via inter-runtime bridges—delivering sprint-by-sprint upgrades with <strong>zero downtime</strong> across international sporting venues.</li>
+      <li>Managed cross-functional agile squads and earned three consecutive <strong>UST Global Certificates of Excellence (2015, 2016, 2018)</strong>.</li>
     </ul>
   </div>
 
-  <div class="page-break"></div>
+  <h2 class="section-title">Selected Prior Roles (2011 – 2020)</h2>
+  <ul class="compact-list">
+    <li><strong>Ness Digital Engineering — Development Lead</strong> (Oct 2019 – Apr 2020): Architected an Angular/TypeScript/Node.js entertainment management SPA on AWS with WCAG 2.1 AA compliance and automated CI/CD production delivery.</li>
+    <li><strong>Moonraft Innovation Labs (UST Global) — User Interface Architect</strong> (May 2019 – Jul 2019): Engineered a cross-framework npm UI Design System (LitElement Web Components, React, Angular) eliminating squad duplication, plus an Ionic/Angular guest app for TLC Group of Hotels.</li>
+    <li><strong>InnoBrik Software Technologies — Co-Founder &amp; Technical Leader</strong> (Feb 2011 – Jan 2015): Co-founded startup practice, directing product architecture, technology evaluation, and full-cycle web/mobile delivery for early-stage ventures.</li>
+    <li><strong>ThoughtFocus Technologies — UI Architect &amp; Tech Lead</strong> (Oct 2011 – Mar 2014): Architected an interactive 3D Aftermarket Parts Explorer spanning millions of industrial SKUs, rapid prototyping pipelines, and dairy logistics apps.</li>
+  </ul>
 
-  <!-- ThoughtFocus -->
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <span class="exp-role">UI Architect & Tech Lead</span> — 
-        <span class="exp-company">ThoughtFocus Technologies</span>
-      </div>
-      <span class="exp-tenure">Oct 2011 – Mar 2014</span>
-    </div>
-    <div class="exp-subhead">Bengaluru, India · Aftermarket Parts 3D Explorer & Enterprise Solutions</div>
-    <ul class="exp-bullets">
-      <li>Architected an enterprise Aftermarket Parts Explorer catalog supporting millions of industrial and automotive parts with high-speed search and filtering.</li>
-      <li>Engineered an interactive 3D inspection viewer enabling buyers to explore, rotate, and measure 3D models of components prior to purchasing.</li>
-      <li>Established rapid design-to-code prototyping pipelines; bootstrapped enterprise search systems and logistics management applications for a large milk/dairy corporation.</li>
-    </ul>
-  </div>
-
-  <!-- Independent Consultant / Cisco BMS -->
-  <div class="exp-item">
-    <div class="exp-header">
-      <div>
-        <span class="exp-role">Independent Consultant (UX Designer & Full-Stack Developer)</span> — 
-        <span class="exp-company">Cisco Systems & Vodafone</span>
-      </div>
-      <span class="exp-tenure">Apr 2008 – Feb 2011</span>
-    </div>
-    <div class="exp-subhead">Bengaluru, India · Building Management Systems (BMS) Unified Dashboard</div>
-    <ul class="exp-bullets">
-      <li>Designed and developed the <strong>Cisco Campus Unified Facility Dashboard</strong>, integrating telemetry and control for AHUs, VRVs, industrial chillers, and campus environmental sensors.</li>
-      <li>Awarded formal <strong>Cisco Certificate of Appreciation (2010)</strong> for outstanding operational visualization and intelligent facility telemetry. Delivered real-time data visualization dashboards for <strong>Vodafone</strong>.</li>
-    </ul>
-  </div>
-
-  <!-- Earlier Career Foundation -->
-  <div class="exp-item" style="margin-bottom: 6px;">
-    <div class="exp-header">
-      <span class="exp-role">Earlier Career & Foundational Experience</span>
-      <span class="exp-tenure">2004 – 2015</span>
-    </div>
-    <ul class="exp-bullets">
-      <li><strong>InnoBrik Software Technologies</strong> — Co-Founder & Technical Leader (Feb 2011 – Jan 2015): Spearheaded product engineering, tech stack evaluation, and agile delivery across startup ventures and enterprise client engagements.</li>
-      <li><strong>CAE Simulation Technologies</strong> — Visual Database Developer (Sep 2007 – Apr 2008): Engineered 3D synthetic visual databases, topographical terrain models, and runway textures for real-time military and civil flight simulators under locked 60 FPS budgets.</li>
-      <li><strong>Cognizant Technology Solutions</strong> — Programmer Analyst Trainee (Apr 2004 – Dec 2004): Maintained mission-critical mainframe applications, COBOL routines, and DB2 queries for the DUNSLINK commercial credit platform.</li>
-    </ul>
-  </div>
+  <h2 class="section-title">Earlier Foundational Experience (2004 – 2011)</h2>
+  <ul class="compact-list">
+    <li><strong>Independent Consultant — Cisco Systems &amp; Vodafone</strong> (Apr 2008 – Feb 2011): Built the Cisco Campus Unified BMS Facility Dashboard (AHUs, chillers, power telemetry), earning a <strong>Cisco Certificate of Appreciation (2010)</strong>, plus Vodafone network dashboards.</li>
+    <li><strong>CAE Simulation Technologies — Visual Database Developer</strong> (Sep 2007 – Apr 2008): Engineered synthetic 3D terrain models and procedural runway textures for military/civil flight simulators at locked 60 FPS budgets.</li>
+    <li><strong>Cognizant Technology Solutions — Programmer Analyst Trainee</strong> (Apr 2004 – Dec 2004): Maintained mainframe, COBOL, and DB2 systems for the DUNSLINK commercial credit platform.</li>
+  </ul>
 </section>
 
 <!-- EDUCATION & AWARDS -->
@@ -488,24 +383,22 @@
       <h2 class="section-title">Education</h2>
       <div class="edu-card">
         <h4>Master of Science (M.S.) in Computing</h4>
-        <p><strong>Robert Gordon University</strong>, Aberdeen, Scotland, UK (2005 – 2006)</p>
-        <p style="font-size: 8pt; color: #64748b;">Specialization: Human Interface Design & Development</p>
+        <p><strong>Robert Gordon University</strong>, Aberdeen, Scotland, UK (2005 – 2006) · Specialization: Human Interface Design &amp; Development</p>
       </div>
       <div class="edu-card">
         <h4>Bachelor of Engineering (B.E.) in ECE</h4>
-        <p><strong>Bapuji Institute of Engineering & Technology (BIET)</strong>, Davanagere, India (1999 – 2003)</p>
-        <p style="font-size: 8pt; color: #64748b;">Electronics & Communication Engineering</p>
+        <p><strong>Bapuji Institute of Engineering &amp; Technology (BIET)</strong>, Davanagere, India (1999 – 2003) · Electronics &amp; Communication</p>
       </div>
     </div>
     <div>
-      <h2 class="section-title">Key Honors & Awards</h2>
-      <div class="award-card">
-        <h4>Cisco Certificate of Appreciation (2010)</h4>
-        <p>Awarded for excellence in UX design and engineering of the Cisco Campus Unified BMS Facility Dashboard.</p>
-      </div>
+      <h2 class="section-title">Key Honors &amp; Recognition</h2>
       <div class="award-card">
         <h4>UST Global Certificates of Excellence (2015, 2016, 2018)</h4>
-        <p>Triple recognition for technical leadership, innovation, and client delivery on Cisco Stadium Vision.</p>
+        <p>Triple recognition for technical leadership, zero-downtime modernization, and client delivery on Cisco Stadium Vision.</p>
+      </div>
+      <div class="award-card">
+        <h4>Cisco Certificate of Appreciation (2010)</h4>
+        <p>Awarded for UX design and engineering excellence on the Cisco Campus Unified BMS Facility Dashboard.</p>
       </div>
     </div>
   </div>

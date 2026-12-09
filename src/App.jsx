@@ -1,5 +1,4 @@
 import React, { useEffect, useRef, useState } from 'react';
-import maheshLogo from '../maheshLogo.svg';
 import maheshPortrait from '../maheshBgRemoved01.png';
 import nessLogo from '../ness.png';
 import moonraftLogo from '../moonraft.png';
@@ -7,7 +6,6 @@ import ustLogo from '../UST.png';
 import ciscoLogo from '../cisco.png';
 import thoughtfocusLogo from '../thoughtfocusbig.png';
 import caeLogo from '../cae.png';
-import linkedinLogo from '../logo-linkedin.svg';
 import TechnoyanaLogo from './TechnoyanaLogo';
 
 const EMAIL_ADDRESS = 'hid.mahesh@gmail.com';
@@ -17,299 +15,110 @@ const LINKEDIN_URL = 'https://www.linkedin.com/in/maheshchandrahegde/';
 
 const navItems = [
   { id: 'ventures', label: 'Ventures' },
-  { id: 'recent-posts', label: 'Recent Posts' },
-  { id: 'expertise', label: 'Expertise' },
+  { id: 'capabilities', label: 'Capabilities' },
   { id: 'experience', label: 'Experience' },
-  { id: 'contact', label: 'Get In Touch', isCta: true },
+  { id: 'contact', label: 'Contact' },
 ];
 
-const executiveMetrics = [
-  { value: '18+ Years', label: 'Tech Leadership' },
-  { value: '3', label: 'Ventures & Divisions' },
-  { value: '4×', label: 'Cisco & UST Awards' },
+const trustedOrganizations = [
+  { name: 'Cisco', logo: ciscoLogo },
+  { name: 'Philips Healthcare', logo: null },
+  { name: 'UST Global', logo: ustLogo },
+  { name: 'Ness', logo: nessLogo },
+  { name: 'Moonraft', logo: moonraftLogo },
+  { name: 'ThoughtFocus', logo: thoughtfocusLogo },
+  { name: 'CAE', logo: caeLogo },
 ];
 
-const clientLogos = [
-  ['Cisco', ciscoLogo],
-  ['UST Global', ustLogo],
-  ['Ness Digital Engineering', nessLogo],
-  ['Moonraft Innovation Labs', moonraftLogo],
-  ['ThoughtFocus', thoughtfocusLogo],
-  ['CAE Simulators', caeLogo],
-];
-
-const flagshipDivisions = [
+const ventures = [
   {
-    name: 'Technoyana Digital Transformation Services',
-    subtitle: 'Private Limited (Est. 2021) · Co-Founder & Technology Leader',
-    badge: 'Core Powerhouse & Incubator',
-    description:
-      'Directing product architecture, AI-assisted engineering, and creative technology vision. Leading distributed development of industrial software, CNC machine interfaces, microfinance platforms, and 3D architectural applications.',
-    pillars: [
-      'Scalable Cloud Architecture',
-      'Firebase, Node.js & React',
-      'Distributed Engineering Models',
-      'HCI Design Systems',
-    ],
-    website: 'https://technoyana.in/',
-    websiteLabel: 'technoyana.in',
-  },
-  {
-    name: 'Srushtilabs',
-    subtitle: 'A Technoyana Division · Founder & Creative Technologist',
-    badge: 'Spatial AI & 3D Tech',
-    description:
-      'Pioneering AI-assisted modular 3D asset generation and spatial computing workflows. Architecting game-ready, low-poly pipelines optimized for WebGL, Unreal Engine, and Unity with automated retopology and PBR textures.',
-    pillars: [
-      'Aksham3d (Modular 3D Assets)',
-      'Generative AI Pipelines',
-      'Unreal Engine & Unity Optimization',
-      'ayam3d Exploratory R&D',
-    ],
-    website: 'https://srushtilabs.com',
-    websiteLabel: 'srushtilabs.com',
-  },
-  {
-    name: 'Twitan',
-    subtitle: 'A Technoyana Division · Founder & Product Design Lead',
-    badge: 'Sports SaaS Studio',
-    description:
-      'High-reliability operational SaaS studio for tournament directors, academies, and live match scoring. Engineered Shutlify (Badminton OS) and Twicket (Cricket Engine) with multi-role permissions and offline-capable PWAs.',
-    pillars: [
-      'Shutlify (Badminton OS)',
-      'Twicket (Cricket Scoring)',
-      'Automated Bracket Generators',
-      'Venue-Ready Offline PWAs',
-    ],
-    website: 'https://twitan.com',
-    websiteLabel: 'twitan.com',
-  },
-];
-
-const technoyanaPosts = [
-  {
-    id: 'news-1',
-    date: 'August 1, 2026',
-    dateTime: '2026-08-01',
-    category: 'Product & R&D Update',
-    author: 'SrushtiLabs Team',
-    title: 'SrushtiLabs Showcases Aksham3d for Game-Ready 3D Asset Bundles',
+    index: '01',
+    name: 'Technoyana',
+    role: 'Founder & Principal Architect',
     summary:
-      'Technoyana Private Limited powers Aksham3d under SrushtiLabs, delivering low-poly modular 3D assets for Unreal Engine & Unity. Game developers and 3D artists can generate, retopologize, and export optimized assets within minutes.',
-    tag: 'Aksham3d · ayam3d R&D',
-    link: 'https://srushtilabs.com/aksham3d/',
-    linkLabel: 'Explore Aksham3d',
+      'Independent product lab & elastic consulting studio (20+ senior IT network; industrial CNC, WebGL digital twins, cloud SaaS).',
+    href: 'https://technoyana.in/',
+    domain: 'technoyana.in',
   },
   {
-    id: 'news-2',
-    date: 'July 15, 2026',
-    dateTime: '2026-07-15',
-    category: 'Corporate News',
-    author: 'Leadership Team',
-    title: 'Technoyana Engineering Updates & Product Roadmap',
+    index: '02',
+    name: 'SrushtiLabs — Aksham3D & Ayam3D',
+    role: 'Spatial AI & 3D Lab',
     summary:
-      'Overview of recent achievements in custom product engineering, cloud infrastructure, and enterprise SaaS solutions. Expanding development and scaling core architectures across Twitan and SrushtiLabs suites.',
-    tag: 'Cloud & Enterprise SaaS',
-    link: 'https://technoyana.in/',
-    linkLabel: 'Read on Technoyana.in',
+      'Generative modular 3D pipelines (~5–10× faster game & viz prototyping) and deterministic parametric AI CAD.',
+    href: 'https://srushtilabs.com/',
+    domain: 'srushtilabs.com',
   },
   {
-    id: 'news-3',
-    date: 'June 20, 2026',
-    dateTime: '2026-06-20',
-    category: 'Product Update',
-    author: 'Sports Tech Team',
-    title: 'Twitan Sports Suite Introduces Shutlify & Twicket Platforms',
+    index: '03',
+    name: 'eBodhya',
+    role: 'Consulting CTO & Equity Partner',
     summary:
-      'Engineered by Technoyana, Twitan provides operational software including Shutlify for badminton tournament management and Twicket for cricket match scoring, engineered with offline PWA reliability for low-connectivity venues.',
-    tag: 'Shutlify · Twicket OS',
-    link: 'https://twitan.com',
-    linkLabel: 'Visit Twitan.com',
+      'Board-agnostic AI Academic OS powered by curriculum-aware RAG, vector DBs, and agentic workflows.',
+    href: 'https://ebodhya.in/',
+    domain: 'ebodhya.in',
+  },
+  {
+    index: '04',
+    name: 'Twitan — Shutlify & Twicket',
+    role: 'Sports SaaS Studio',
+    summary:
+      'Offline-first PWA tournament and live court scoring platforms built for 100% venue continuity.',
+    href: 'https://twitan.com/',
+    domain: 'twitan.com',
   },
 ];
 
-const careerRoles = [
+const capabilities = [
   {
-    role: 'Senior Technology Lead',
-    company: 'Cyient',
-    period: 'Nov 2023 – Mar 2025',
-    duration: '1 yr 5 mos',
-    location: 'Bangalore Urban (Hybrid)',
-    categories: ['enterprise', 'leadership'],
-    description:
-      'Spearheaded the design and development of a web-based patient monitoring platform for Philips, optimized for intensive care (ICU) and critical care units (CCU), enabling real-time clinical decision support and hospital infrastructure integration.',
+    index: '01',
+    title: 'AI & Agentic Systems',
+    stack: 'AI Strategy, RAG Pipelines, Vector Databases, Agentic Workflows, Structured Guardrails',
   },
   {
-    role: 'Lead - Development',
-    company: 'Ness Digital Engineering',
-    period: 'Oct 2019 – Apr 2020',
-    duration: '7 mos',
-    location: 'Bengaluru Area',
-    categories: ['enterprise', 'leadership'],
-    description:
-      'Architected frontend infrastructure and led Angular enterprise applications development adhering to stringent accessibility and security standards while guiding UI engineering best practices.',
+    index: '02',
+    title: 'Spatial AI & 3D Web',
+    stack: 'Aksham3D, Ayam3D, Three.js, WebGL, Blender Automation, PBR Pipelines, Digital Twins',
   },
   {
-    role: 'User Interface Architect',
-    company: 'Moonraft Innovation Labs',
-    period: 'May 2019 – Jul 2019',
-    duration: '3 mos',
-    location: 'Bengaluru Area',
-    categories: ['enterprise'],
-    description:
-      'Led development of mobile and web applications for premier hospitality clients and engineered a cross-platform UI design system using web components (LitElement).',
+    index: '03',
+    title: 'Enterprise Architecture',
+    stack: 'System Design (HLD/LLD), Docker, Microservices, Load Balancing, Message Queues, AWS & GCP',
   },
   {
-    role: 'Associate Project Manager & Senior Systems Analyst',
-    company: 'UST Global / CISCO',
-    period: 'Feb 2015 – Feb 2019',
-    duration: '4 yrs 1 mo',
-    location: 'Bangalore & Cisco Campus',
-    categories: ['enterprise', 'leadership'],
-    description:
-      'Consultant at Cisco Systems designing intelligent facility dashboards, rich data visualizations, and enterprise management interfaces with high-performance real-time telemetry.',
-  },
-  {
-    role: 'Co-Founder & Technology Leader',
-    company: 'InnoBrik Software Technologies',
-    period: 'Feb 2011 – Oct 2014',
-    duration: '3 yrs 9 mos',
-    location: 'Bangalore',
-    categories: ['leadership'],
-    description:
-      'Co-founded and scaled startup engineering teams, architecting custom web and mobile products from initial concept to commercial launch.',
-  },
-  {
-    role: 'Consultant : UX/UI Tech Lead & Independent Consultant',
-    company: 'ThoughtFocus & Consulting Practice',
-    period: 'Apr 2008 – Mar 2014',
-    duration: '6 yrs',
-    location: 'Bangalore',
-    categories: ['enterprise', 'leadership'],
-    description:
-      'Delivered creative data visualizations, rich internet applications, and dashboards for clients including Vodafone, Cisco, and DGLogik.',
-  },
-  {
-    role: 'Visual Database Developer',
-    company: 'CAE',
-    period: 'Sep 2007 – Apr 2008',
-    duration: '8 mos',
-    location: 'Bangalore',
-    categories: ['enterprise'],
-    description:
-      'Engineered high-fidelity 3D terrain and visual databases for civil and military flight simulators.',
+    index: '04',
+    title: 'Mission-Critical Web',
+    stack: 'React, TypeScript, Next.js, Angular, Node.js, 60 FPS Telemetry, Offline PWAs, WCAG AA',
   },
 ];
 
-const experienceFilters = [
-  { id: 'all', label: 'All Roles' },
-  { id: 'leadership', label: 'Leadership & Founding' },
-  { id: 'enterprise', label: 'Enterprise & Architecture' },
-];
-
-const expertisePillars = [
+const experienceLedger = [
   {
-    id: 'spatial',
-    title: 'Spatial Computing & 3D',
-    summary: 'Real-time rendering, modular 3D pipelines, and automated geometry preparation.',
-    skills: [
-      'WebGL',
-      'WebGPU',
-      'Unreal Engine',
-      'Unity',
-      'Blender',
-      '3ds Max',
-      'Modular Asset Bundles',
-      'PBR & Automated Retopology',
-    ],
+    period: '2021 – Present',
+    org: 'Technoyana & SrushtiLabs',
+    detail: 'Founder & Principal Architect; elastic 20+ consultant network, Aksham3D, Ayam3D & Twitan SaaS.',
   },
   {
-    id: 'ai',
-    title: 'Generative AI & Tooling',
-    summary: 'Production AI workflows transforming creative prompts into structured assets.',
-    skills: [
-      'AI 3D Generation Workflows',
-      'Aksham3d',
-      'ayam3d Generative R&D',
-      'Prompt & Asset Synthesis Pipelines',
-    ],
+    period: '2026 – Present',
+    org: 'eBodhya Technologies',
+    detail: 'Consulting CTO & Equity Partner; RAG/agentic Academic OS onboarding initial institutional clients.',
   },
   {
-    id: 'frontend',
-    title: 'Frontend & Systems Architecture',
-    summary: 'Accessible, component-driven web platforms built for scale and longevity.',
-    skills: [
-      'React',
-      'TypeScript',
-      'Next.js',
-      'Angular',
-      'LitElement Web Components',
-      'Design Systems',
-      'State Management',
-    ],
+    period: '2023 – 2025',
+    org: 'Cyient / Philips Healthcare',
+    detail: 'Senior Technical Lead; 24/7 ICU clinical telemetry (Web Workers, 60 FPS, zero memory leaks, HIPAA/MFA).',
   },
   {
-    id: 'cloud',
-    title: 'Cloud & Scalable SaaS',
-    summary: 'Resilient distributed backends, real-time sync, and offline-capable web apps.',
-    skills: [
-      'Firebase',
-      'Node.js',
-      'Serverless',
-      'Offline PWAs',
-      'Real-Time Sync',
-      'Multi-Role Permissions',
-      'Microservices',
-    ],
+    period: '2015 – 2019',
+    org: 'UST Global / Cisco Systems',
+    detail: 'Associate PM & Sr. Analyst; 4-year zero-downtime Strangler-Fig migration of Cisco Stadium Vision; 3× Excellence Awards.',
+  },
+  {
+    period: '2004 – 2020',
+    org: 'Ness · Moonraft · InnoBrik · ThoughtFocus · Cisco BMS · CAE · Cognizant',
+    detail: 'Enterprise UI design systems (LitElement), 3D flight simulators & Cisco Appreciation Award (2010).',
   },
 ];
-
-function PillarIcon({ id }) {
-  switch (id) {
-    case 'spatial':
-      return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-          <path d="M12 2 3 7l9 5 9-5-9-5Z" />
-          <path d="M3 7v10l9 5 9-5V7" />
-          <path d="M12 12v10" />
-        </svg>
-      );
-    case 'ai':
-      return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-          <path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3Z" />
-          <path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z" />
-          <path d="M5 16l.7 1.6L7.3 18l-1.6.7L5 20.3l-.7-1.6L2.7 18l1.6-.7L5 16Z" />
-        </svg>
-      );
-    case 'frontend':
-      return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-          <rect x="3" y="4" width="18" height="16" rx="2.5" />
-          <path d="M3 9h18" />
-          <path d="M9 14l-2 2 2 2" />
-          <path d="M15 14l2 2-2 2" />
-        </svg>
-      );
-    default:
-      return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-          <path d="M6.5 19h11a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7.4 9.5 3.8 3.8 0 0 0 6.5 19Z" />
-          <path d="M9 15h6" />
-        </svg>
-      );
-  }
-}
-
-function ExternalIcon() {
-  return (
-    <svg className="inline-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <path d="M11 4h5v5" />
-      <path d="M9 11l7-7" />
-      <path d="M16 12v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h3" />
-    </svg>
-  );
-}
 
 function ThemeIcon({ theme }) {
   if (theme === 'dark') {
@@ -327,67 +136,43 @@ function ThemeIcon({ theme }) {
   );
 }
 
-function CopyIcon({ copied }) {
-  if (copied) {
-    return (
-      <svg className="inline-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M4.5 10.5l3.5 3.5 7.5-8" />
-      </svg>
-    );
-  }
-  return (
-    <svg className="inline-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      <rect x="7" y="7" width="9" height="9" rx="1.5" />
-      <path d="M13 7V5.5A1.5 1.5 0 0 0 11.5 4h-6A1.5 1.5 0 0 0 4 5.5v6A1.5 1.5 0 0 0 5.5 13H7" />
-    </svg>
-  );
-}
-
 export default function App() {
   const [theme, setTheme] = useState(() => {
-    if (typeof document !== 'undefined' && document.documentElement.dataset.theme === 'dark') {
-      return 'dark';
+    if (typeof document !== 'undefined' && document.documentElement.dataset.theme === 'light') {
+      return 'light';
     }
-    return 'light';
+    return 'dark';
   });
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
-  const [scrollProgress, setScrollProgress] = useState(0);
   const [showBackToTop, setShowBackToTop] = useState(false);
-  const [experienceFilter, setExperienceFilter] = useState('all');
-  const [copiedEmail, setCopiedEmail] = useState(false);
   const [statusMessage, setStatusMessage] = useState('');
 
   const menuToggleRef = useRef(null);
-  const copyTimerRef = useRef(null);
 
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
     try {
       localStorage.setItem('theme', theme);
     } catch {
-      // Ignore storage errors in restricted browsing contexts
+      // Ignore storage errors in restricted environments
     }
   }, [theme]);
 
   useEffect(() => {
-    const updateScrollMetrics = () => {
-      const scrollTop = window.scrollY || document.documentElement.scrollTop;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const ratio = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
-      setScrollProgress(ratio);
-      setShowBackToTop(scrollTop > 480);
+    const onScroll = () => {
+      const y = window.scrollY || document.documentElement.scrollTop;
+      setShowBackToTop(y > 520);
     };
-
-    updateScrollMetrics();
-    window.addEventListener('scroll', updateScrollMetrics, { passive: true });
-    return () => window.removeEventListener('scroll', updateScrollMetrics);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
   useEffect(() => {
-    const sectionIds = ['home', 'ventures', 'recent-posts', 'expertise', 'experience', 'contact'];
-    const elements = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
-    if (!elements.length || typeof IntersectionObserver === 'undefined') {
+    const ids = ['home', 'ventures', 'capabilities', 'experience', 'contact'];
+    const els = ids.map((id) => document.getElementById(id)).filter(Boolean);
+    if (!els.length || typeof IntersectionObserver === 'undefined') {
       return undefined;
     }
 
@@ -400,13 +185,10 @@ export default function App() {
           setActiveSection(visible[0].target.id);
         }
       },
-      {
-        rootMargin: '-22% 0px -58% 0px',
-        threshold: [0.1, 0.35, 0.6],
-      },
+      { rootMargin: '-25% 0px -55% 0px', threshold: [0.1, 0.35, 0.6] },
     );
 
-    elements.forEach((el) => observer.observe(el));
+    els.forEach((el) => observer.observe(el));
     return () => observer.disconnect();
   }, []);
 
@@ -416,14 +198,12 @@ export default function App() {
         setMobileMenuOpen(false);
       }
     };
-
     const onKeyDown = (event) => {
       if (event.key === 'Escape' && mobileMenuOpen) {
         setMobileMenuOpen(false);
         menuToggleRef.current?.focus();
       }
     };
-
     window.addEventListener('resize', onResize);
     window.addEventListener('keydown', onKeyDown);
     return () => {
@@ -432,62 +212,12 @@ export default function App() {
     };
   }, [mobileMenuOpen]);
 
-  useEffect(
-    () => () => {
-      if (copyTimerRef.current) {
-        window.clearTimeout(copyTimerRef.current);
-      }
-    },
-    [],
-  );
-
   const toggleTheme = () => {
     setTheme((prev) => {
       const next = prev === 'dark' ? 'light' : 'dark';
       setStatusMessage(`Switched to ${next} mode.`);
       return next;
     });
-  };
-
-  const handleCopyEmail = async () => {
-    let copied = false;
-    if (navigator.clipboard?.writeText) {
-      try {
-        await navigator.clipboard.writeText(EMAIL_ADDRESS);
-        copied = true;
-      } catch {
-        copied = false;
-      }
-    }
-
-    if (!copied) {
-      try {
-        const helper = document.createElement('textarea');
-        helper.value = EMAIL_ADDRESS;
-        helper.setAttribute('readonly', '');
-        helper.style.position = 'fixed';
-        helper.style.opacity = '0';
-        document.body.appendChild(helper);
-        helper.select();
-        copied = document.execCommand('copy');
-        document.body.removeChild(helper);
-      } catch {
-        copied = false;
-      }
-    }
-
-    if (copied) {
-      setCopiedEmail(true);
-      setStatusMessage(`Email address ${EMAIL_ADDRESS} copied to clipboard.`);
-      if (copyTimerRef.current) {
-        window.clearTimeout(copyTimerRef.current);
-      }
-      copyTimerRef.current = window.setTimeout(() => {
-        setCopiedEmail(false);
-      }, 2500);
-    } else {
-      setStatusMessage(`Email address is ${EMAIL_ADDRESS}.`);
-    }
   };
 
   const handleBackToTop = () => {
@@ -503,55 +233,69 @@ export default function App() {
     }
   };
 
-  const filteredRoles =
-    experienceFilter === 'all'
-      ? careerRoles
-      : careerRoles.filter((role) => role.categories.includes(experienceFilter));
-
-  const logoTextColor = theme === 'dark' ? '#f8fafc' : '#0f172a';
+  const logoTextColor = theme === 'dark' ? '#f5f3ef' : '#121418';
 
   return (
-    <div className="page-shell">
-      <div className="scroll-progress-track" aria-hidden="true">
-        <div className="scroll-progress-fill" style={{ width: `${scrollProgress}%` }} />
-      </div>
-
-      {/* Accessibility: Live status announcements for screen readers */}
+    <div className="site-root">
       <div className="sr-only" role="status" aria-live="polite">
         {statusMessage}
       </div>
 
-      {/* Accessibility: Skip-to-content bypass link */}
       <a href="#main-content" className="skip-link">
         Skip to main content
       </a>
 
-      {/* Header & Primary Navigation */}
+      {/* Minimal Full-Width Sticky Topbar */}
       <header className="topbar">
-        <a className="brand" href="#home" aria-label="Maheshchandra Hegde, return to top">
-          <img src={maheshLogo} alt="" aria-hidden="true" width="40" height="40" />
-          <span className="brand-text">
-            <strong>Maheshchandra Hegde</strong>
-            <span className="brand-title">Founder &amp; CTO · Technoyana</span>
-          </span>
+        <a className="brand" href="#home" aria-label="Maheshchandra Hegde, home">
+          <span className="brand-mark" aria-hidden="true"></span>
+          <span className="brand-word">MAHESH</span>
         </a>
 
-        <div className="topbar-controls">
+        <nav
+          id="primary-nav-drawer"
+          className={`nav-drawer ${mobileMenuOpen ? 'is-open' : ''}`}
+          aria-label="Primary navigation"
+        >
+          <ul className="nav-links">
+            {navItems.map((item) => {
+              const isActive = activeSection === item.id;
+              return (
+                <li key={item.id}>
+                  <a
+                    href={`#${item.id}`}
+                    className={isActive ? 'is-active' : undefined}
+                    aria-current={isActive ? 'location' : undefined}
+                    onClick={() => setMobileMenuOpen(false)}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
+
+        <div className="topbar-actions">
           <button
             type="button"
-            className="icon-btn theme-toggle"
+            className="theme-btn"
             onClick={toggleTheme}
             aria-pressed={theme === 'dark'}
             aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
           >
             <ThemeIcon theme={theme} />
-            <span className="theme-toggle-label">{theme === 'dark' ? 'Light' : 'Dark'}</span>
           </button>
+
+          <a href="#contact" className="split-cta">
+            <span className="split-cta-arrow" aria-hidden="true">→</span>
+            <span className="split-cta-text">LET’S TALK</span>
+          </a>
 
           <button
             ref={menuToggleRef}
             type="button"
-            className="icon-btn menu-toggle"
+            className="menu-toggle"
             aria-expanded={mobileMenuOpen}
             aria-controls="primary-nav-drawer"
             aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
@@ -573,410 +317,186 @@ export default function App() {
             </svg>
           </button>
         </div>
-
-        <nav
-          id="primary-nav-drawer"
-          className={`nav-drawer ${mobileMenuOpen ? 'is-open' : ''}`}
-          aria-label="Primary navigation"
-        >
-          <ul className="nav-links">
-            {navItems.map((item) => {
-              const isActive = activeSection === item.id;
-              return (
-                <li key={item.id}>
-                  <a
-                    href={`#${item.id}`}
-                    className={`${item.isCta ? 'nav-highlight' : ''} ${isActive ? 'is-active' : ''}`.trim()}
-                    aria-current={isActive ? 'location' : undefined}
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              );
-            })}
-          </ul>
-        </nav>
       </header>
 
       <main id="main-content" tabIndex="-1">
-        {/* Hero Section */}
+        {/* Full-Viewport Editorial Hero */}
         <section className="hero" id="home" aria-labelledby="hero-heading">
-          <div className="hero-copy">
-            <div className="badge-wrapper">
-              <span className="eyebrow-badge">Founder &amp; CTO · Creative Technologist</span>
-            </div>
+          {/* Portrait Stage Layer */}
+          <div className="hero-backdrop" aria-hidden="true">
+            <div className="hero-orb"></div>
+            <img
+              src={maheshPortrait}
+              alt=""
+              className="hero-portrait"
+              loading="eager"
+              width="520"
+              height="620"
+            />
+            <div className="hero-vignette"></div>
+          </div>
 
-            <h1 id="hero-heading">
-              Building AI-driven <span className="text-gradient">3D asset platforms</span> &amp; spatial computing solutions.
-            </h1>
+          <div className="hero-inner">
+            <div className="hero-copy">
+              <p className="hero-eyebrow">
+                <span className="eyebrow-dot" aria-hidden="true"></span>
+                PRINCIPAL ARCHITECT · CONSULTING CTO · 20+ YRS
+              </p>
 
-            <p className="hero-text">
-              Co-Founder and Technology Leader at <strong>Technoyana Digital Transformation Services</strong>.
-              Overseeing flagship ventures including <strong>Srushtilabs</strong> (AI-assisted modular 3D assets &amp; Aksham3d)
-              and <strong>Twitan</strong> (high-reliability sports SaaS suite including Shutlify and Twicket).
-            </p>
+              <h1 id="hero-heading" className="hero-statement">
+                <span className="tone-bright">ARCHITECTING</span>{' '}
+                <span className="tone-dim">AI SYSTEMS,</span>
+                <br />
+                <span className="tone-dim">SPATIAL 3D &amp;</span>{' '}
+                <span className="tone-bright">ENTERPRISE SCALE</span>
+              </h1>
 
-            <div className="hero-cta-group">
-              <a href="#ventures" className="btn btn-primary">
-                Explore Ventures
-                <span className="btn-arrow" aria-hidden="true">→</span>
-              </a>
-              <a href="#recent-posts" className="btn btn-secondary">
-                Technoyana Posts &amp; News
-              </a>
-              <a
-                href={LINKEDIN_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn btn-linkedin"
-              >
-                <img src={linkedinLogo} alt="" aria-hidden="true" width="18" height="18" />
-                <span>LinkedIn Profile</span>
-                <span className="sr-only"> (opens in new tab)</span>
-              </a>
-            </div>
+              <p className="hero-lead">
+                Remote CTO consulting, RAG &amp; agentic AI, modular 3D (Aksham3D, Ayam3D), and scalable systems via Technoyana &amp; eBodhya.
+              </p>
 
-            <ul className="hero-metrics" aria-label="Career highlights">
-              {executiveMetrics.map((metric) => (
-                <li key={metric.label} className="hero-metric-card">
-                  <strong>{metric.value}</strong>
-                  <span>{metric.label}</span>
-                </li>
-              ))}
-            </ul>
-
-            <div className="quick-contact-row" aria-label="Quick contact">
-              <div className="email-action-group">
-                <a href={`mailto:${EMAIL_ADDRESS}`} className="quick-contact-link">
-                  <span className="icon-dot" aria-hidden="true"></span>
-                  {EMAIL_ADDRESS}
+              <div className="hero-cta-row">
+                <a href={PHONE_HREF} className="btn btn-accent">
+                  <span>CALL ME FOR HIRE</span>
+                  <span aria-hidden="true">→</span>
                 </a>
-                <button
-                  type="button"
-                  className={`copy-chip ${copiedEmail ? 'is-copied' : ''}`}
-                  onClick={handleCopyEmail}
-                  aria-label="Copy email address"
-                >
-                  <CopyIcon copied={copiedEmail} />
-                  <span>{copiedEmail ? 'Copied!' : 'Copy'}</span>
-                </button>
-              </div>
-              <a href={PHONE_HREF} className="quick-contact-link">
-                <span className="icon-dot" aria-hidden="true"></span>
-                {PHONE_NUMBER}
-              </a>
-              <span className="quick-contact-loc">Bengaluru, Karnataka, India</span>
-            </div>
-          </div>
-
-          {/* Hero Right: Clean Founder Portrait & Venture Showcase */}
-          <div className="hero-showcase">
-            <div className="hero-portrait-card">
-              <div className="portrait-frame">
-                <div className="portrait-grid-backdrop" aria-hidden="true"></div>
-                <div className="portrait-ambient-glow" aria-hidden="true"></div>
-                <img
-                  src={maheshPortrait}
-                  alt="Portrait of Maheshchandra Hegde, Founder and CTO"
-                  className="portrait-img"
-                  loading="eager"
-                  width="380"
-                  height="420"
-                />
+                <a href="#contact" className="btn btn-outline">
+                  CONNECT WITH ME
+                </a>
               </div>
 
-              <div className="portrait-details">
-                <div className="portrait-brand-row">
-                  <TechnoyanaLogo height={22} textColor={logoTextColor} />
-                  <span className="portrait-est">Est. 2021</span>
-                </div>
-
-                <div className="portrait-venture-pills">
-                  <a
-                    href="https://srushtilabs.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mini-venture-pill"
-                  >
-                    <span className="pill-dot dot-srushti" aria-hidden="true">3D</span>
-                    <span>
-                      <strong>Srushtilabs</strong>
-                      <span className="mini-venture-sub">Spatial AI</span>
-                    </span>
-                    <span className="sr-only"> (opens in new tab)</span>
-                  </a>
-                  <a
-                    href="https://twitan.com"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="mini-venture-pill"
-                  >
-                    <span className="pill-dot dot-twitan" aria-hidden="true">OS</span>
-                    <span>
-                      <strong>Twitan</strong>
-                      <span className="mini-venture-sub">Sports SaaS</span>
-                    </span>
-                    <span className="sr-only"> (opens in new tab)</span>
-                  </a>
-                </div>
+              <div className="hero-inline-links">
+                <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+                  LINKEDIN <span aria-hidden="true">↗</span>
+                  <span className="sr-only"> (opens in new tab)</span>
+                </a>
+                <span className="inline-sep" aria-hidden="true">·</span>
+                <a href={`mailto:${EMAIL_ADDRESS}`}>{EMAIL_ADDRESS}</a>
               </div>
             </div>
           </div>
-        </section>
 
-        {/* Flagship Ventures Section */}
-        <section className="section" id="ventures" aria-labelledby="ventures-heading">
-          <div className="section-header">
-            <p className="section-eyebrow">Technology Leadership &amp; Ventures</p>
-            <h2 id="ventures-heading">Technoyana &amp; Flagship Divisions</h2>
-            <p className="section-desc">
-              Powering modern enterprise solutions, generative 3D asset engineering, and domain-specific SaaS platforms.
-            </p>
-          </div>
-
-          <div className="ventures-grid">
-            {flagshipDivisions.map((division) => (
-              <article key={division.name} className="venture-card">
-                <div className="venture-header">
-                  <span className="venture-badge">{division.badge}</span>
-                  <span className="venture-domain">{division.websiteLabel}</span>
-                </div>
-
-                <h3>{division.name}</h3>
-                <p className="venture-subtitle">{division.subtitle}</p>
-                <p className="venture-description">{division.description}</p>
-
-                <ul className="venture-pillars" aria-label={`${division.name} key capabilities`}>
-                  {division.pillars.map((pillar) => (
-                    <li key={pillar} className="pillar-tag">
-                      {pillar}
-                    </li>
-                  ))}
-                </ul>
-
-                <div className="venture-action">
-                  <a
-                    href={division.website}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="venture-btn"
-                  >
-                    <span>Visit {division.websiteLabel}</span>
-                    <ExternalIcon />
-                    <span className="sr-only"> (opens in new tab)</span>
-                  </a>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        {/* Recent Posts from technoyana.in */}
-        <section className="section section-highlight" id="recent-posts" aria-labelledby="posts-heading">
-          <div className="section-header">
-            <p className="section-eyebrow">Technoyana.in Insights &amp; Updates</p>
-            <div className="header-with-logo">
-              <h2 id="posts-heading">Recent Posts &amp; News</h2>
-              <a
-                href="https://technoyana.in/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="logo-badge-link"
-                aria-label="Visit Technoyana.in (opens in new tab)"
-              >
-                <TechnoyanaLogo height={24} textColor={logoTextColor} decorative />
-              </a>
-            </div>
-            <p className="section-desc">
-              Latest product announcements, generative 3D updates, and engineering roadmaps from Technoyana.
-            </p>
-          </div>
-
-          <div className="posts-grid">
-            {technoyanaPosts.map((post) => (
-              <article key={post.id} className="post-card">
-                <div className="post-meta">
-                  <span className="post-category">{post.category}</span>
-                  <time className="post-date" dateTime={post.dateTime}>{post.date}</time>
-                </div>
-
-                <h3 className="post-title">{post.title}</h3>
-                <p className="post-summary">{post.summary}</p>
-
-                <div className="post-footer">
-                  <span className="post-tag">{post.tag}</span>
-                  <a
-                    href={post.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="post-link"
-                  >
-                    <span>{post.linkLabel}</span>
-                    <span aria-hidden="true">→</span>
-                    <span className="sr-only"> — {post.title} (opens in new tab)</span>
-                  </a>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <div className="posts-banner">
-            <div>
-              <strong>Explore the full Technoyana innovation ecosystem</strong>
-              <p>Discover client engineering case studies, spatial AI demos, and software services.</p>
-            </div>
-            <a
-              href="https://technoyana.in/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
-              <span>Visit Technoyana.in</span>
-              <ExternalIcon />
-              <span className="sr-only"> (opens in new tab)</span>
+          {/* Giant Full-Width Display Name & Hire Stamp */}
+          <div className="hero-bottom-stage">
+            <a href="#contact" className="hero-hire-stamp">
+              HIRE ME NOW
             </a>
+            <div className="hero-giant-name" aria-hidden="true">
+              <span>MAHESH</span>
+              <span>HEGDE</span>
+            </div>
           </div>
         </section>
 
-        {/* Core Expertise Section */}
-        <section className="section" id="expertise" aria-labelledby="expertise-heading">
-          <div className="section-header">
-            <p className="section-eyebrow">Competencies &amp; Capabilities</p>
-            <h2 id="expertise-heading">Pillars of Architectural Expertise</h2>
-            <p className="section-desc">
-              Bridging high-performance UI/UX systems with scalable full-stack pipelines and spatial technologies.
-            </p>
-          </div>
-
-          <div className="expertise-grid">
-            {expertisePillars.map((pillar) => (
-              <article key={pillar.id} className="expertise-card">
-                <div className="expertise-card-head">
-                  <span className="expertise-icon-badge" aria-hidden="true">
-                    <PillarIcon id={pillar.id} />
+        {/* Trusted Enterprise Strip */}
+        <section className="trusted-strip" aria-label="Trusted by teams at">
+          <span className="trusted-label">TRUSTED BY TEAMS AT</span>
+          <ul className="trusted-list">
+            {trustedOrganizations.map((org) => (
+              <li key={org.name} className="trusted-item">
+                {org.logo ? (
+                  <span className="trusted-logo-plate">
+                    <img src={org.logo} alt={org.name} loading="lazy" />
                   </span>
-                  <div>
-                    <h3>{pillar.title}</h3>
-                    <p className="expertise-summary">{pillar.summary}</p>
-                  </div>
-                </div>
-                <ul className="skill-chip-list" aria-label={`${pillar.title} skills`}>
-                  {pillar.skills.map((skill) => (
-                    <li key={skill} className="skill-chip">
-                      {skill}
-                    </li>
-                  ))}
-                </ul>
-              </article>
+                ) : (
+                  <span className="trusted-text-badge">{org.name}</span>
+                )}
+              </li>
             ))}
-          </div>
+          </ul>
         </section>
 
-        {/* Career & Consulting Experience */}
-        <section className="section" id="experience" aria-labelledby="experience-heading">
-          <div className="section-header section-header-row">
-            <div>
-              <p className="section-eyebrow">Track Record &amp; Leadership</p>
-              <h2 id="experience-heading">Enterprise &amp; Consulting Experience</h2>
-              <p className="section-desc">
-                Proven track record across global tech enterprises, startups, and specialized engineering consultancies.
-              </p>
-            </div>
-
-            <div className="experience-controls">
-              <div className="filter-group" role="group" aria-label="Filter experience by focus">
-                {experienceFilters.map((filter) => (
-                  <button
-                    key={filter.id}
-                    type="button"
-                    className={`filter-pill ${experienceFilter === filter.id ? 'is-active' : ''}`}
-                    aria-pressed={experienceFilter === filter.id}
-                    onClick={() => setExperienceFilter(filter.id)}
-                  >
-                    {filter.label}
-                  </button>
-                ))}
-              </div>
-              <p className="filter-count" aria-live="polite">
-                Showing {filteredRoles.length} of {careerRoles.length} roles
-              </p>
-            </div>
+        {/* 01 / Ventures & Partnerships */}
+        <section className="band" id="ventures" aria-labelledby="ventures-heading">
+          <div className="band-header">
+            <p className="band-eyebrow">01 / VENTURES &amp; PARTNERSHIPS</p>
+            <h2 id="ventures-heading" className="band-title">WHAT I BUILD</h2>
           </div>
 
-          <ol className="experience-timeline">
-            {filteredRoles.map((exp) => (
-              <li key={`${exp.company}-${exp.role}`} className="timeline-item">
-                <div className="timeline-rail">
-                  <span className="timeline-marker" aria-hidden="true"></span>
-                  <span className="timeline-period">{exp.period}</span>
-                  <span className="timeline-duration">{exp.duration}</span>
-                  {exp.location && <span className="timeline-location">{exp.location}</span>}
+          <ol className="venture-list">
+            {ventures.map((item) => (
+              <li key={item.index} className="venture-row">
+                <span className="venture-index">{item.index}</span>
+                <div className="venture-identity">
+                  <h3>{item.name}</h3>
+                  <span className="venture-role">{item.role}</span>
                 </div>
-                <article className="exp-card">
-                  <div className="exp-role-row">
-                    <h3 className="exp-role">{exp.role}</h3>
-                    <span className="exp-company-badge">{exp.company}</span>
-                  </div>
-                  <p className="exp-description">{exp.description}</p>
-                </article>
+                <p className="venture-summary">{item.summary}</p>
+                <a
+                  href={item.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="venture-link"
+                >
+                  <span>{item.domain}</span>
+                  <span aria-hidden="true">↗</span>
+                  <span className="sr-only"> (opens in new tab)</span>
+                </a>
               </li>
             ))}
           </ol>
         </section>
 
-        {/* Client & Enterprise Recognition */}
-        <section className="section" id="companies" aria-labelledby="companies-heading">
-          <div className="section-header">
-            <p className="section-eyebrow">Trusted by Global Teams</p>
-            <h2 id="companies-heading">Enterprise Consulting &amp; Client History</h2>
+        {/* 02 / Core Capabilities */}
+        <section className="band" id="capabilities" aria-labelledby="capabilities-heading">
+          <div className="band-header">
+            <p className="band-eyebrow">02 / SERVICES &amp; CAPABILITIES</p>
+            <h2 id="capabilities-heading" className="band-title">HOW I HELP</h2>
           </div>
 
-          <ul className="logo-grid">
-            {clientLogos.map(([name, src]) => (
-              <li key={name} className="logo-tile">
-                <div className="logo-tile-media">
-                  <img src={src} alt="" aria-hidden="true" loading="lazy" />
-                </div>
-                <span className="logo-tile-name">{name}</span>
-              </li>
+          <div className="capabilities-grid">
+            {capabilities.map((cap) => (
+              <article key={cap.index} className="capability-col">
+                <span className="capability-index">{cap.index}</span>
+                <h3>{cap.title}</h3>
+                <p>{cap.stack}</p>
+              </article>
             ))}
-          </ul>
+          </div>
         </section>
 
-        {/* Contact Section */}
-        <section className="section contact-section" id="contact" aria-labelledby="contact-heading">
-          <div className="contact-box">
-            <p className="contact-eyebrow">Available for Advisory &amp; Architecture</p>
-            <h2 id="contact-heading">Let’s Build Something Exceptional</h2>
-            <p>
-              Interested in AI-driven 3D workflows, spatial computing architectures, or enterprise product engineering?
-              Feel free to connect.
-            </p>
+        {/* 03 / Selected Experience Ledger */}
+        <section className="band" id="experience" aria-labelledby="experience-heading">
+          <div className="band-header">
+            <p className="band-eyebrow">03 / 20+ YEARS TRACK RECORD</p>
+            <h2 id="experience-heading" className="band-title">SELECTED EXPERIENCE</h2>
+          </div>
 
-            <div className="contact-actions">
-              <a href={`mailto:${EMAIL_ADDRESS}`} className="btn btn-primary">
-                Email: {EMAIL_ADDRESS}
+          <ol className="ledger-list">
+            {experienceLedger.map((row) => (
+              <li key={row.org} className="ledger-row">
+                <span className="ledger-period">{row.period}</span>
+                <strong className="ledger-org">{row.org}</strong>
+                <p className="ledger-detail">{row.detail}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        {/* Bold Full-Width Call-to-Action */}
+        <section className="cta-band" id="contact" aria-labelledby="contact-heading">
+          <div className="cta-band-inner">
+            <p className="band-eyebrow">04 / DIRECT ENGAGEMENT</p>
+            <h2 id="contact-heading" className="cta-headline">
+              AVAILABLE FOR REMOTE CONSULTING, FRACTIONAL CTO &amp; TECHNICAL PARTNERSHIPS.
+            </h2>
+
+            <div className="cta-actions">
+              <a href={PHONE_HREF} className="btn btn-accent">
+                <span>CALL ME FOR HIRE — {PHONE_NUMBER}</span>
+                <span aria-hidden="true">→</span>
               </a>
-              <button
-                type="button"
-                className="btn btn-secondary"
-                onClick={handleCopyEmail}
-              >
-                <CopyIcon copied={copiedEmail} />
-                <span>{copiedEmail ? 'Email Copied!' : 'Copy Email'}</span>
-              </button>
-              <a href={PHONE_HREF} className="btn btn-secondary">
-                Call: {PHONE_NUMBER}
+              <a href={`mailto:${EMAIL_ADDRESS}`} className="btn btn-outline">
+                CONNECT VIA EMAIL
               </a>
               <a
                 href={LINKEDIN_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn btn-linkedin"
+                className="btn btn-outline"
               >
-                <img src={linkedinLogo} alt="" aria-hidden="true" width="18" height="18" />
-                <span>Connect on LinkedIn</span>
+                <span>LINKEDIN</span>
+                <span aria-hidden="true">↗</span>
                 <span className="sr-only"> (opens in new tab)</span>
               </a>
             </div>
@@ -984,41 +504,39 @@ export default function App() {
         </section>
       </main>
 
-      {/* Footer */}
+      {/* Ultra-Clean Single-Row Footer */}
       <footer className="footer">
-        <div className="footer-content">
-          <div className="footer-left">
-            <strong>Maheshchandra Hegde</strong>
-            <p>Founder &amp; CTO · Technoyana Digital Transformation Services Pvt. Ltd.</p>
-          </div>
-          <nav className="footer-links" aria-label="External profiles and ventures">
-            <ul>
-              <li>
-                <a href="https://technoyana.in" target="_blank" rel="noopener noreferrer">
-                  technoyana.in <span className="sr-only">(opens in new tab)</span>
-                </a>
-              </li>
-              <li>
-                <a href="https://srushtilabs.com" target="_blank" rel="noopener noreferrer">
-                  srushtilabs.com <span className="sr-only">(opens in new tab)</span>
-                </a>
-              </li>
-              <li>
-                <a href="https://twitan.com" target="_blank" rel="noopener noreferrer">
-                  twitan.com <span className="sr-only">(opens in new tab)</span>
-                </a>
-              </li>
-              <li>
-                <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
-                  LinkedIn <span className="sr-only">(opens in new tab)</span>
-                </a>
-              </li>
-            </ul>
-          </nav>
+        <div className="footer-brand">
+          <TechnoyanaLogo height={20} textColor={logoTextColor} />
+          <span className="footer-copy">
+            © {new Date().getFullYear()} Maheshchandra Hegde · Bengaluru, India
+          </span>
         </div>
-        <div className="footer-bottom">
-          © {new Date().getFullYear()} Maheshchandra Hegde. All rights reserved.
-        </div>
+
+        <nav className="footer-nav" aria-label="Ventures and profiles">
+          <ul>
+            <li>
+              <a href="https://technoyana.in/" target="_blank" rel="noopener noreferrer">
+                technoyana.in <span className="sr-only">(opens in new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://srushtilabs.com/" target="_blank" rel="noopener noreferrer">
+                srushtilabs.com <span className="sr-only">(opens in new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://ebodhya.in/" target="_blank" rel="noopener noreferrer">
+                ebodhya.in <span className="sr-only">(opens in new tab)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://twitan.com/" target="_blank" rel="noopener noreferrer">
+                twitan.com <span className="sr-only">(opens in new tab)</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
       </footer>
 
       {showBackToTop && (
@@ -1028,7 +546,7 @@ export default function App() {
           onClick={handleBackToTop}
           aria-label="Back to top"
         >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M12 19V5" />
             <path d="M5 12l7-7 7 7" />
           </svg>
