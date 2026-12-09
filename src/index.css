@@ -175,19 +175,20 @@ img {
   align-items: center;
   gap: 10px;
   font-family: var(--font-display);
-  font-size: 1.55rem;
+  font-size: clamp(1.18rem, 1.8vw, 1.45rem);
   font-weight: 800;
   letter-spacing: 0.04em;
   color: var(--ink);
+  white-space: nowrap;
   flex-shrink: 0;
 }
 
-.brand-mark {
-  width: 10px;
-  height: 10px;
-  background: var(--accent);
-  border-radius: 2px;
-  display: inline-block;
+.brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 3px;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 .nav-drawer {

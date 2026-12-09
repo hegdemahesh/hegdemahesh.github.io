@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import maheshLogo from '../maheshLogo.svg';
 import maheshPortrait from '../maheshBgRemoved01.png';
 import nessLogo from '../ness.png';
 import moonraftLogo from '../moonraft.png';
@@ -248,8 +249,15 @@ export default function App() {
       {/* Minimal Full-Width Sticky Topbar */}
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Maheshchandra Hegde, home">
-          <span className="brand-mark" aria-hidden="true"></span>
-          <span className="brand-word">MAHESH</span>
+          <img
+            src={maheshLogo}
+            alt=""
+            aria-hidden="true"
+            className="brand-logo"
+            width="28"
+            height="28"
+          />
+          <span className="brand-word">MAHESHCHANDRA HEGDE</span>
         </a>
 
         <nav
