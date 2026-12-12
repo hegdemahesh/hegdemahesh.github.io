@@ -27,7 +27,7 @@ Principal Technology Architect and Consulting CTO with **20+ years** of hands-on
 ## Current Leadership, Ventures & Strategic Partnerships
 
 ### Technoyana Digital Transformation Services Pvt. Ltd. — Founder & Principal Technology Architect
-**May 2021 – Present · Bengaluru & Sirsi, India ([technoyana.in](https://technoyana.in/))**
+**Apr 2025 – Present (Revived Operations) · May 2021 – Oct 2023 (Founding Phase) · Bengaluru & Sirsi, India ([technoyana.in](https://technoyana.in/))**
 - Operate an independent engineering practice and product lab leveraging an **elastic talent network of 20+ senior IT consultants** engaged on demand (non-employee contractor model) alongside an academic R&D Center of Excellence with **RVCE & RVITM**.
 - **SrushtiLabs — Aksham3D ([srushtilabs.com/aksham3d/](https://srushtilabs.com/aksham3d/)):** Architected an AI modular 3D asset & mesh platform featuring automated Blender remeshing, automated PBR baking (*Chitra PBR*), and game-ready glTF/FBX export for Unreal Engine, Unity, and WebGL—compressing environment blockout, retopology, and PBR texturing from multi-hour manual workflows into minutes (**~5–10× faster game & visualization prototyping**) and cutting browser WebGL memory by **~80%** via object pooling and resource disposal.
 - **SrushtiLabs — Ayam3D ([ayam3d.in](https://ayam3d.in/)):** Built a deterministic parametric AI CAD & constraint modeling engine converting text prompts and sketches into exact B-Rep solids, feature trees, and engineering STEP files in seconds, eliminating polygon cleanup overhead.
@@ -43,7 +43,7 @@ Principal Technology Architect and Consulting CTO with **20+ years** of hands-on
 ## Enterprise & Consulting Experience
 
 ### Cyient Limited / Philips Healthcare — Senior Technical Lead (React / Node.js)
-**Nov 2023 – Mar 2025 · Bengaluru, India** *(Concurrent Advisory Oversight at Technoyana)*
+**Nov 2023 – Mar 2025 · Bengaluru, India** *(Full-Time Enterprise Engagement)*
 - Led web-tier architecture for Philips IntelliSpace Critical Care & Anesthesia (ICCA) clinical software deployed in 24/7 hospital ICUs and anesthesia departments globally.
 - Offloaded 50Hz streaming patient telemetry into Web Workers with virtualized canvas rendering, sustaining a locked **60 FPS and zero memory leaks** under continuous bedside operation while enforcing MFA, RBAC, XSS prevention, and strict HIPAA/PHI compliance.
 

@@ -5,6 +5,7 @@ import nessLogo from '../ness.png';
 import moonraftLogo from '../moonraft.png';
 import ustLogo from '../UST.png';
 import ciscoLogo from '../cisco.png';
+import philipsLogo from '../philips.png';
 import thoughtfocusLogo from '../thoughtfocusbig.png';
 import caeLogo from '../cae.png';
 import TechnoyanaLogo from './TechnoyanaLogo';
@@ -23,7 +24,7 @@ const navItems = [
 
 const trustedOrganizations = [
   { name: 'Cisco', logo: ciscoLogo },
-  { name: 'Philips Healthcare', logo: null },
+  { name: 'Philips Healthcare', logo: philipsLogo },
   { name: 'UST Global', logo: ustLogo },
   { name: 'Ness', logo: nessLogo },
   { name: 'Moonraft', logo: moonraftLogo },
@@ -89,15 +90,15 @@ const capabilities = [
   {
     index: '04',
     title: 'Mission-Critical Web',
-    stack: 'React, TypeScript, Next.js, Angular, Node.js, 60 FPS Telemetry, Offline PWAs, WCAG AA',
+    stack: 'React, TypeScript, Next.js, Angular, Node.js, Offline PWAs, WCAG AA',
   },
 ];
 
 const experienceLedger = [
   {
-    period: '2021 – Present',
-    org: 'Technoyana & SrushtiLabs',
-    detail: 'Founder & Principal Architect; elastic 20+ consultant network, Aksham3D, Ayam3D & Twitan SaaS.',
+    period: 'Apr 2025 – Present',
+    org: 'Technoyana & SrushtiLabs (Revived Operations)',
+    detail: 'Founder & Principal Architect; elastic 20+ consultant network, Aksham3D, Ayam3D, RVCE/RVITM CoE & Twitan SaaS.',
   },
   {
     period: '2026 – Present',
@@ -105,12 +106,17 @@ const experienceLedger = [
     detail: 'Consulting CTO & Equity Partner; RAG/agentic Academic OS onboarding initial institutional clients.',
   },
   {
-    period: '2023 – 2025',
+    period: 'Nov 2023 – Mar 2025',
     org: 'Cyient / Philips Healthcare',
-    detail: 'Senior Technical Lead; 24/7 ICU clinical telemetry (Web Workers, 60 FPS, zero memory leaks, HIPAA/MFA).',
+    detail: 'Senior Technical Lead (Full-Time); 24/7 ICU clinical telemetry (Web Workers, 60 FPS, zero memory leaks, HIPAA/MFA).',
   },
   {
-    period: '2015 – 2019',
+    period: 'May 2021 – Oct 2023',
+    org: 'Technoyana Digital Transformation Services (Founding Phase)',
+    detail: 'Co-Founder & Principal Architect; custom SaaS, fintech, CNC controller UIs & client product delivery.',
+  },
+  {
+    period: 'Feb 2015 – Feb 2019',
     org: 'UST Global / Cisco Systems',
     detail: 'Associate PM & Sr. Analyst; 4-year zero-downtime Strangler-Fig migration of Cisco Stadium Vision; 3× Excellence Awards.',
   },
@@ -402,13 +408,9 @@ export default function App() {
           <ul className="trusted-list">
             {trustedOrganizations.map((org) => (
               <li key={org.name} className="trusted-item">
-                {org.logo ? (
-                  <span className="trusted-logo-plate">
-                    <img src={org.logo} alt={org.name} loading="lazy" />
-                  </span>
-                ) : (
-                  <span className="trusted-text-badge">{org.name}</span>
-                )}
+                <span className="trusted-logo-plate">
+                  <img src={org.logo} alt={org.name} loading="lazy" />
+                </span>
               </li>
             ))}
           </ul>
@@ -472,7 +474,7 @@ export default function App() {
 
           <ol className="ledger-list">
             {experienceLedger.map((row) => (
-              <li key={row.org} className="ledger-row">
+              <li key={`${row.period}-${row.org}`} className="ledger-row">
                 <span className="ledger-period">{row.period}</span>
                 <strong className="ledger-org">{row.org}</strong>
                 <p className="ledger-detail">{row.detail}</p>

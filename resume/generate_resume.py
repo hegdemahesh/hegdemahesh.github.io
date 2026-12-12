@@ -329,9 +329,9 @@ def generate_html_and_pdf():
         <span class="exp-role">Founder &amp; Principal Technology Architect</span> —
         <span class="exp-company">Technoyana Digital Transformation Services Pvt. Ltd.</span>
       </div>
-      <span class="exp-tenure">May 2021 – Present</span>
+      <span class="exp-tenure">Apr 2025 – Present · Founding: May 2021 – Oct 2023</span>
     </div>
-    <div class="exp-subhead">Bengaluru &amp; Sirsi, India · Product Lab &amp; Consulting Practice (<a href="https://technoyana.in" target="_blank">technoyana.in</a>) · Elastic Distributed Consultant Model</div>
+    <div class="exp-subhead">Bengaluru &amp; Sirsi, India · Revived Operations (Apr 2025 – Present) &amp; Founding Phase (May 2021 – Oct 2023) (<a href="https://technoyana.in" target="_blank">technoyana.in</a>) · Elastic Distributed Consultant Model</div>
     <ul class="exp-bullets">
       <li>Operate an independent engineering practice and product lab leveraging an <strong>elastic talent network of 20+ senior IT consultants</strong> engaged on demand (non-employee contractor model) alongside an academic R&amp;D Center of Excellence with <strong>RVCE &amp; RVITM</strong>.</li>
       <li><strong>SrushtiLabs — Aksham3D (<a href="https://srushtilabs.com/aksham3d/" target="_blank">srushtilabs.com/aksham3d/</a>)</strong>: Architected an AI modular 3D asset &amp; mesh platform featuring automated Blender remeshing, automated PBR baking (<em>Chitra PBR</em>), and game-ready <code>glTF</code>/<code>FBX</code> export for Unreal Engine, Unity, and WebGL—compressing environment blockout, retopology, and PBR texturing from multi-hour manual workflows into minutes (<strong>~5–10× faster game &amp; visualization prototyping</strong>) and cutting browser WebGL memory by <strong>~80%</strong> via object pooling and resource disposal.</li>
@@ -370,7 +370,7 @@ def generate_html_and_pdf():
       </div>
       <span class="exp-tenure">Nov 2023 – Mar 2025</span>
     </div>
-    <div class="exp-subhead">Bengaluru, India · Philips IntelliSpace Critical Care &amp; Anesthesia (ICCA) · Concurrent Advisory Oversight at Technoyana</div>
+    <div class="exp-subhead">Bengaluru, India · Philips IntelliSpace Critical Care &amp; Anesthesia (ICCA) · Full-Time Enterprise Engagement</div>
     <ul class="exp-bullets">
       <li>Led web-tier architecture for Philips ICCA clinical software deployed in 24/7 hospital ICUs and anesthesia departments globally.</li>
       <li>Offloaded 50Hz streaming patient telemetry into <strong>Web Workers</strong> with virtualized canvas rendering, sustaining a locked <strong>60 FPS and zero memory leaks</strong> under continuous bedside operation while enforcing MFA, RBAC, XSS prevention, and strict HIPAA/PHI compliance.</li>
@@ -685,8 +685,8 @@ def generate_docx():
         doc,
         "Founder & Principal Technology Architect",
         "Technoyana Digital Transformation Services Pvt. Ltd.",
-        "May 2021 – Present",
-        "Bengaluru & Sirsi, India · Product Lab & Consulting Practice (technoyana.in) · Elastic Distributed Consultant Model",
+        "Apr 2025 – Present · Founding Phase: May 2021 – Oct 2023",
+        "Bengaluru & Sirsi, India · Revived Operations (Apr 2025 – Present) & Founding Phase (May 2021 – Oct 2023) (technoyana.in) · Elastic Distributed Consultant Model",
     )
     add_bullet_item(
         doc,
@@ -736,7 +736,7 @@ def generate_docx():
         "Senior Technical Lead (React / Node.js)",
         "Cyient Limited / Philips Healthcare",
         "Nov 2023 – Mar 2025",
-        "Bengaluru, India · Philips IntelliSpace Critical Care & Anesthesia (ICCA) · Concurrent Advisory Oversight at Technoyana",
+        "Bengaluru, India · Philips IntelliSpace Critical Care & Anesthesia (ICCA) · Full-Time Enterprise Engagement",
     )
     add_bullet_item(
         doc,
@@ -876,13 +876,23 @@ def generate_docx():
     ra4.font.size = Pt(8.1)
     ra4.font.color.rgb = RGBColor(71, 85, 105)
 
-    try:
-        doc.save(DOCX_PATH)
-        print(f"[OK] Generated DOCX ({os.path.getsize(DOCX_PATH)} bytes) at: {DOCX_PATH}")
-    except PermissionError:
-        fallback_path = os.path.join(SCRIPT_DIR, "CV_maheshchandra_hegde_updated.docx")
-        doc.save(fallback_path)
-        print(f"[NOTE] '{DOCX_PATH}' is locked by Word. Saved updated file to: {fallback_path}")
+    candidates = [
+        DOCX_PATH,
+        os.path.join(SCRIPT_DIR, "CV_maheshchandra_hegde_updated.docx"),
+        os.path.join(SCRIPT_DIR, "CV_maheshchandra_hegde_v2.docx"),
+        os.path.join(SCRIPT_DIR, "CV_maheshchandra_hegde_v3.docx"),
+    ]
+    for path in candidates:
+        try:
+            doc.save(path)
+            if path == DOCX_PATH:
+                print(f"[OK] Generated DOCX ({os.path.getsize(path)} bytes) at: {path}")
+            else:
+                print(f"[NOTE] Primary DOCX is locked by Word. Saved updated file to: {path}")
+            return
+        except PermissionError:
+            continue
+    print("[WARN] All DOCX target files are locked by Microsoft Word. Close Word and re-run to update .docx.")
 
 
 def main():

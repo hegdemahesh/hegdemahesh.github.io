@@ -598,20 +598,6 @@ img {
   object-fit: contain;
 }
 
-.trusted-text-badge {
-  display: inline-flex;
-  align-items: center;
-  height: 36px;
-  padding: 0 14px;
-  border-radius: 3px;
-  border: 1px solid var(--line-strong);
-  font-family: var(--font-mono);
-  font-size: 0.74rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: var(--ink-secondary);
-}
-
 /* ============================================================
    FULL-WIDTH EDITORIAL BANDS
    ============================================================ */
@@ -784,7 +770,7 @@ img {
 
 .ledger-row {
   display: grid;
-  grid-template-columns: 150px minmax(220px, 0.9fr) minmax(280px, 1.8fr);
+  grid-template-columns: 185px minmax(220px, 0.9fr) minmax(280px, 1.8fr);
   align-items: baseline;
   gap: 24px;
   padding: 16px 0;
